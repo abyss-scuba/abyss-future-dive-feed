@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-30T10:19:47.769+11:00",
+  "checkedAt": "2026-11-30T11:01:04.250+11:00",
   "localDate": "2026-11-30",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -8,23 +8,23 @@
     {
       "key": "calendar",
       "label": "Sydney Dive Calendar",
-      "state": "FAIL",
-      "checkedAt": "2026-11-29",
-      "count": 76,
-      "publishedUniqueEventLinks": 76,
+      "state": "PASS",
+      "checkedAt": "2026-11-30",
+      "count": 73,
+      "publishedUniqueEventLinks": 73,
       "due": "08:00",
       "workflow": "sync-helpscout-calendar.yml",
       "latestRun": {
-        "id": 46203947999,
+        "id": 46326210364,
         "event": "schedule",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/46203947999"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/46326210364"
       },
       "lastSuccessfulScheduledRun": {
-        "id": 46203947999,
-        "createdAt": "2026-11-28T23:56:05Z",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/46203947999"
+        "id": 46326210364,
+        "createdAt": "2026-11-29T23:59:07Z",
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/46326210364"
       },
       "articles": [
         {
@@ -33,20 +33,15 @@
           "name": "Upcoming Sydney dive dates — schedule snapshot",
           "collectionId": "6ab98d4249f1bc2c6aefca54",
           "checkDates": [
-            "2026-11-29"
+            "2026-11-30"
           ],
-          "eventLinks": 76,
-          "bodyHash": "e285f25efaea33922c08dc68eb5e3d19368e220b3d8695fdd91271d10a66bc8d",
-          "errors": [
-            "published-check-date-not-current"
-          ],
+          "eventLinks": 73,
+          "bodyHash": "9dea960050f3140794dd71f3391ae4afe9f7503c113a0f6f92e45bdb97e6ce2c",
+          "errors": [],
           "warnings": []
         }
       ],
-      "errors": [
-        "daily-publication-receipt-missing",
-        "Upcoming Sydney dive dates — schedule snapshot: published-check-date-not-current"
-      ],
+      "errors": [],
       "warnings": []
     },
     {
@@ -228,7 +223,7 @@
     {
       "key": "travel",
       "label": "Dive Travel",
-      "state": "WARN",
+      "state": "FAIL",
       "checkedAt": "2026-11-29T13:35:41.967+11:00",
       "count": 12,
       "publishedUniqueEventLinks": 12,
@@ -257,16 +252,17 @@
           ],
           "eventLinks": 12,
           "bodyHash": "4f52aad9367083817ff105cf39647d2e216376ce7e08f47488d1d3fd9eda339b",
-          "errors": [],
-          "warnings": [
-            "awaiting-todays-refresh"
-          ]
+          "errors": [
+            "published-check-date-not-current"
+          ],
+          "warnings": []
         }
       ],
-      "errors": [],
-      "warnings": [
-        "Upcoming Abyss dive trips — dates and availability snapshot: awaiting-todays-refresh"
-      ]
+      "errors": [
+        "daily-publication-receipt-missing",
+        "Upcoming Abyss dive trips — dates and availability snapshot: published-check-date-not-current"
+      ],
+      "warnings": []
     },
     {
       "key": "shore",
@@ -431,19 +427,18 @@
           "eventLinks": 0,
           "bodyHash": "2fff6f4e4c67e124a330608ceb53a743ca63a0a1c9a219ab2ca8ac3f209357aa",
           "errors": [
+            "published-check-date-not-current",
             "published-date-section-expired"
           ],
-          "warnings": [
-            "awaiting-todays-refresh"
-          ]
+          "warnings": []
         }
       ],
       "errors": [
+        "daily-publication-receipt-missing",
+        "Upcoming Avelo Course Dates — Updated Daily: published-check-date-not-current",
         "Upcoming Avelo Course Dates — Updated Daily: published-date-section-expired"
       ],
-      "warnings": [
-        "Upcoming Avelo Course Dates — Updated Daily: awaiting-todays-refresh"
-      ]
+      "warnings": []
     }
   ],
   "monitorErrors": [],
@@ -452,6 +447,6 @@
   "delivery": {
     "issue": 57,
     "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/issues/57",
-    "action": "daily-deduplicated"
+    "action": "updated"
   }
 }
