@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-30T20:55:45.042+11:00",
-  "localDate": "2026-11-30",
+  "checkedAt": "2026-12-01T15:37:17.418+11:00",
+  "localDate": "2026-12-01",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
   "sources": [
     {
       "key": "calendar",
       "label": "Sydney Dive Calendar",
-      "state": "PASS",
+      "state": "FAIL",
       "checkedAt": "2026-11-30",
       "count": 73,
       "publishedUniqueEventLinks": 73,
@@ -37,11 +37,16 @@
           ],
           "eventLinks": 73,
           "bodyHash": "9dea960050f3140794dd71f3391ae4afe9f7503c113a0f6f92e45bdb97e6ce2c",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         }
       ],
-      "errors": [],
+      "errors": [
+        "daily-publication-receipt-missing",
+        "Upcoming Sydney dive dates — schedule snapshot: published-check-date-not-current"
+      ],
       "warnings": []
     },
     {
@@ -54,11 +59,11 @@
       "due": "04:00",
       "workflow": "sync-helpscout-boat.yml",
       "latestRun": {
-        "id": 46314709744,
+        "id": 46576852338,
         "event": "schedule",
         "status": "completed",
         "conclusion": "failure",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/46314709744"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/46576852338"
       },
       "lastSuccessfulScheduledRun": {
         "id": 45511395122,
@@ -93,7 +98,7 @@
     {
       "key": "courses",
       "label": "Sydney Dive Courses",
-      "state": "PASS",
+      "state": "FAIL",
       "checkedAt": "2026-11-30T10:03:41.883+11:00",
       "count": 71,
       "publishedUniqueEventLinks": 71,
@@ -122,7 +127,9 @@
           ],
           "eventLinks": 22,
           "bodyHash": "f366f824d7474557bb21ccbd0a3f6d88b05389e76b7c1fdc67f8f8db1f3783ac",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         },
         {
@@ -135,7 +142,9 @@
           ],
           "eventLinks": 22,
           "bodyHash": "fad74fd46b7c0e817238b6a17897851c3d9db4203e0e84de5cd846b746981474",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         },
         {
@@ -148,7 +157,9 @@
           ],
           "eventLinks": 21,
           "bodyHash": "4a0ea799f3f4a6271c6bc1850a873d2a8ef609fdf000151d7a368f934b1f8e20",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         },
         {
@@ -161,7 +172,9 @@
           ],
           "eventLinks": 12,
           "bodyHash": "442e772dd08fb85c925234238662ce3c6a9b202de155706f5b8b3a6fdcab5c45",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         },
         {
@@ -174,7 +187,9 @@
           ],
           "eventLinks": 4,
           "bodyHash": "ec07513e195ae047d554591b00f23f1e2d377d5e9d668213cf0c0c673f55295b",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         },
         {
@@ -187,7 +202,9 @@
           ],
           "eventLinks": 12,
           "bodyHash": "57e99beb31bd389e694913df7e28607e370ce3a279b849adbee702fc4ab1e90c",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         },
         {
@@ -200,7 +217,9 @@
           ],
           "eventLinks": 3,
           "bodyHash": "995aeb4e15162b32a64025c921fd9d8965aa169a4b8535db0b9ec6248a4a0736",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         },
         {
@@ -213,17 +232,29 @@
           ],
           "eventLinks": 3,
           "bodyHash": "4d022a894cd4bba40bbacd451e4c947e8ef95a29e9f9254e92ae478e8fbf35a3",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         }
       ],
-      "errors": [],
+      "errors": [
+        "daily-publication-receipt-missing",
+        "Upcoming Sydney Course Dates — Updated Daily: published-check-date-not-current",
+        "Upcoming Sydney Advanced Open Water and Refresher Dates — Updated Daily: published-check-date-not-current",
+        "Upcoming Sydney Specialty Courses Dates — Updated Daily: published-check-date-not-current",
+        "Upcoming Sydney Rescue and First Aid Dates — Updated Daily: published-check-date-not-current",
+        "Upcoming Sydney Freediving, Mermaid and Avelo Dates — Updated Daily: published-check-date-not-current",
+        "Upcoming Sydney Professional and Technical Courses Dates — Updated Daily: published-check-date-not-current",
+        "Steadier buoyancy for underwater photos — Peak Performance Buoyancy dates: published-check-date-not-current",
+        "PADI Freediver in Sydney: published-check-date-not-current"
+      ],
       "warnings": []
     },
     {
       "key": "travel",
       "label": "Dive Travel",
-      "state": "PASS",
+      "state": "FAIL",
       "checkedAt": "2026-11-30T13:55:43.015+11:00",
       "count": 12,
       "publishedUniqueEventLinks": 12,
@@ -252,17 +283,22 @@
           ],
           "eventLinks": 12,
           "bodyHash": "5d4a96e3b2eadd242041549f6fa4211a496da66078cdd055667a24d139cd27e4",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         }
       ],
-      "errors": [],
+      "errors": [
+        "daily-publication-receipt-missing",
+        "Upcoming Abyss dive trips — dates and availability snapshot: published-check-date-not-current"
+      ],
       "warnings": []
     },
     {
       "key": "shore",
       "label": "Shore Diving",
-      "state": "PASS",
+      "state": "FAIL",
       "checkedAt": "2026-11-30T10:19:19.140+11:00",
       "count": 36,
       "publishedUniqueEventLinks": 36,
@@ -291,17 +327,22 @@
           ],
           "eventLinks": 36,
           "bodyHash": "82c3c8cc57df3a0f98976b9a026d4292e3ba89f814cbc547be20b613900f83da",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         }
       ],
-      "errors": [],
+      "errors": [
+        "daily-publication-receipt-missing",
+        "Upcoming Shore dive dates — schedule snapshot: published-check-date-not-current"
+      ],
       "warnings": []
     },
     {
       "key": "beginner",
       "label": "Beginner Dive Calendar",
-      "state": "PASS",
+      "state": "FAIL",
       "checkedAt": "2026-11-29T22:46:45.307Z",
       "count": 102,
       "publishedUniqueEventLinks": 102,
@@ -330,7 +371,9 @@
           ],
           "eventLinks": 102,
           "bodyHash": "5896944f2ade9c0e27d7b6db4407b3e1a6d1c69177178be735b451273dc9cde3",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         },
         {
@@ -343,7 +386,9 @@
           ],
           "eventLinks": 3,
           "bodyHash": "a269f9316239d9b12a84f29868551d8399056e1585205c83d3c15d6f5c2d18b9",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         },
         {
@@ -356,7 +401,9 @@
           ],
           "eventLinks": 1,
           "bodyHash": "5e4a01112fbb9304228c341eb80625f1230a844903e33d5267cc16cdd92ef19c",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         },
         {
@@ -369,7 +416,9 @@
           ],
           "eventLinks": 1,
           "bodyHash": "6d846d879047570044af192290c35e9472e6ff5e91ad1ad853e1e3f12699af13",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         },
         {
@@ -382,17 +431,26 @@
           ],
           "eventLinks": 1,
           "bodyHash": "4e8b1d7c540998d106e8e5f769c2337831bb5515f1c52e804d3b284d65042ad9",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         }
       ],
-      "errors": [],
+      "errors": [
+        "daily-publication-receipt-missing",
+        "Upcoming beginner dive dates — shore, boat and trips: published-check-date-not-current",
+        "Your first guided dive after certification: what happens and who helps: published-check-date-not-current",
+        "Scuba equipment hire and the total cost of your dive: published-check-date-not-current",
+        "Nervous about your next dive? Support, pace and extra help: published-check-date-not-current",
+        "Can I join a Sydney guided dive without bringing a buddy?: published-check-date-not-current"
+      ],
       "warnings": []
     },
     {
       "key": "avelo",
       "label": "Avelo Diving",
-      "state": "PASS",
+      "state": "FAIL",
       "checkedAt": "2026-11-30T12:46:07.985+11:00",
       "count": 0,
       "publishedUniqueEventLinks": 0,
@@ -421,11 +479,18 @@
           ],
           "eventLinks": 0,
           "bodyHash": "872a00b7c0ef3c6163eee1dc81beb2d2e1abeebb15af5ea6203c2f2f36be33bb",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current",
+            "published-date-section-expired"
+          ],
           "warnings": []
         }
       ],
-      "errors": [],
+      "errors": [
+        "daily-publication-receipt-missing",
+        "Upcoming Avelo Course Dates — Updated Daily: published-check-date-not-current",
+        "Upcoming Avelo Course Dates — Updated Daily: published-date-section-expired"
+      ],
       "warnings": []
     }
   ],
@@ -435,6 +500,6 @@
   "delivery": {
     "issue": 57,
     "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/issues/57",
-    "action": "daily-deduplicated"
+    "action": "updated"
   }
 }
