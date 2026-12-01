@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-01T18:27:09.611+11:00",
+  "checkedAt": "2026-12-01T18:38:52.290+11:00",
   "localDate": "2026-12-01",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -99,22 +99,22 @@
       "key": "courses",
       "label": "Sydney Dive Courses",
       "state": "PASS",
-      "checkedAt": "2026-12-01T16:57:04.633+11:00",
+      "checkedAt": "2026-12-01T18:38:12.600+11:00",
       "count": 72,
       "publishedUniqueEventLinks": 72,
       "due": "07:00",
       "workflow": "sync-helpscout-courses.yml",
       "latestRun": {
-        "id": 46586663762,
+        "id": 46599924028,
         "event": "schedule",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/46586663762"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/46599924028"
       },
       "lastSuccessfulScheduledRun": {
-        "id": 46586663762,
-        "createdAt": "2026-12-01T05:56:38Z",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/46586663762"
+        "id": 46599924028,
+        "createdAt": "2026-12-01T07:37:47Z",
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/46599924028"
       },
       "articles": [
         {
@@ -217,7 +217,7 @@
             "2026-12-01"
           ],
           "eventLinks": 3,
-          "bodyHash": "c83682d1a0cbb9728aee9158b8d85125ea2fc42d61839cd1ca8381b9bd66f8c5",
+          "bodyHash": "d58c0efde6c4bf4b08b7e2002c49bc308589656b9b69d2db6ca7cfaa2abd3c69",
           "errors": [],
           "warnings": []
         }
@@ -452,6 +452,6 @@
   "delivery": {
     "issue": 57,
     "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/issues/57",
-    "action": "updated"
+    "action": "daily-deduplicated"
   }
 }
