@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-02T23:38:45.916+11:00",
-  "localDate": "2026-12-02",
+  "checkedAt": "2026-12-03T00:10:55.897+11:00",
+  "localDate": "2026-12-03",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
   "sources": [
@@ -44,7 +44,6 @@
         }
       ],
       "errors": [
-        "daily-publication-receipt-missing",
         "Upcoming Sydney dive dates — schedule snapshot: published-check-date-not-current"
       ],
       "warnings": []
@@ -88,7 +87,6 @@
         }
       ],
       "errors": [
-        "daily-publication-receipt-missing",
         "Upcoming Sydney boat dives — schedule snapshot: published-check-date-not-current"
       ],
       "warnings": [
@@ -98,23 +96,23 @@
     {
       "key": "courses",
       "label": "Sydney Dive Courses",
-      "state": "FAIL",
-      "checkedAt": "2026-12-01T18:38:12.600+11:00",
+      "state": "PASS",
+      "checkedAt": "2026-12-03T00:10:11.130+11:00",
       "count": 72,
       "publishedUniqueEventLinks": 72,
       "due": "07:00",
       "workflow": "sync-helpscout-courses.yml",
       "latestRun": {
-        "id": 46599924028,
+        "id": 46888543658,
         "event": "schedule",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/46599924028"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/46888543658"
       },
       "lastSuccessfulScheduledRun": {
-        "id": 46599924028,
-        "createdAt": "2026-12-01T07:37:47Z",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/46599924028"
+        "id": 46888543658,
+        "createdAt": "2026-12-02T13:09:45Z",
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/46888543658"
       },
       "articles": [
         {
@@ -123,13 +121,11 @@
           "name": "Upcoming Sydney Course Dates — Updated Daily",
           "collectionId": "6ab8b33984f08c58bb03f7e6",
           "checkDates": [
-            "2026-12-01"
+            "2026-12-03"
           ],
           "eventLinks": 23,
-          "bodyHash": "a0af628fcea3071c97556ff69d0bb62f314fc53efa9bb0b08e079aebaf546fc4",
-          "errors": [
-            "published-check-date-not-current"
-          ],
+          "bodyHash": "f49e2e4dfb1161ffb390a87f74ada94f1ec832258f5ae664497f44abc9409027",
+          "errors": [],
           "warnings": []
         },
         {
@@ -138,13 +134,11 @@
           "name": "Upcoming Sydney Advanced Open Water and Refresher Dates — Updated Daily",
           "collectionId": "6ab8b33984f08c58bb03f7e6",
           "checkDates": [
-            "2026-12-01"
+            "2026-12-03"
           ],
           "eventLinks": 23,
-          "bodyHash": "f8ec463f3c18631791bcfab37f8c6fba8d38a8ba01de4c1ed096d3ec6c695e98",
-          "errors": [
-            "published-check-date-not-current"
-          ],
+          "bodyHash": "8c2e8cc32b89bc56b0c71b1d925491a761b92a28211ef41b88dbd1b83db9ba75",
+          "errors": [],
           "warnings": []
         },
         {
@@ -153,13 +147,11 @@
           "name": "Upcoming Sydney Specialty Courses Dates — Updated Daily",
           "collectionId": "6ab8b33984f08c58bb03f7e6",
           "checkDates": [
-            "2026-12-01"
+            "2026-12-03"
           ],
           "eventLinks": 21,
-          "bodyHash": "bdb4b63097cf6c7f9dc0afc04e99fe237f286327cf056504d66f9d1216e1cfa8",
-          "errors": [
-            "published-check-date-not-current"
-          ],
+          "bodyHash": "90c4fe44fb4a43f07283d70e318d7c854cc379e920a55293a62922e5740fd945",
+          "errors": [],
           "warnings": []
         },
         {
@@ -168,13 +160,11 @@
           "name": "Upcoming Sydney Rescue and First Aid Dates — Updated Daily",
           "collectionId": "6ab8b33984f08c58bb03f7e6",
           "checkDates": [
-            "2026-12-01"
+            "2026-12-03"
           ],
           "eventLinks": 12,
-          "bodyHash": "586a6bbc1e264bc0ca79833ba38306bc630f65a7859389ec0901ae95688b8b51",
-          "errors": [
-            "published-check-date-not-current"
-          ],
+          "bodyHash": "81550e053e80e3dd26290eed911f6247c2ab7ebbd368717d8e1b42d9af48d2b0",
+          "errors": [],
           "warnings": []
         },
         {
@@ -183,13 +173,11 @@
           "name": "Upcoming Sydney Freediving, Mermaid and Avelo Dates — Updated Daily",
           "collectionId": "6ab8b33984f08c58bb03f7e6",
           "checkDates": [
-            "2026-12-01"
+            "2026-12-03"
           ],
           "eventLinks": 4,
-          "bodyHash": "be766d7b086c8ce0b66affea9b8750b377de596cc2688132e226b85619eeebca",
-          "errors": [
-            "published-check-date-not-current"
-          ],
+          "bodyHash": "95acc184fc6fbc6eb4acd77265364a5c058f8b2089aa1a43e789b3f930c24c5e",
+          "errors": [],
           "warnings": []
         },
         {
@@ -198,13 +186,11 @@
           "name": "Upcoming Sydney Professional and Technical Courses Dates — Updated Daily",
           "collectionId": "6ab8b33984f08c58bb03f7e6",
           "checkDates": [
-            "2026-12-01"
+            "2026-12-03"
           ],
           "eventLinks": 12,
-          "bodyHash": "d2eaf6ca4346eb75427bacac93de8fceebe7e92bdabf3ea6faec254ab0628bdb",
-          "errors": [
-            "published-check-date-not-current"
-          ],
+          "bodyHash": "2d195b2c0b119548a0b1163bb9b9bd91e05ae0cdf5645e4677987d18df4482a7",
+          "errors": [],
           "warnings": []
         },
         {
@@ -213,13 +199,11 @@
           "name": "Steadier buoyancy for underwater photos — Peak Performance Buoyancy dates",
           "collectionId": "6ab8b33984f08c58bb03f7e6",
           "checkDates": [
-            "2026-12-01"
+            "2026-12-03"
           ],
           "eventLinks": 3,
-          "bodyHash": "c4e9b1ad03115fe05f39f8b23fdb68ae6c4c0bffd4796fc33b740f641fa25ab8",
-          "errors": [
-            "published-check-date-not-current"
-          ],
+          "bodyHash": "c8b2c9950e650dd3e5125ff2ffbed4a114b87bf782df9e7e1ebe4718a522c822",
+          "errors": [],
           "warnings": []
         },
         {
@@ -228,27 +212,15 @@
           "name": "PADI Freediver in Sydney",
           "collectionId": "6ab8b33984f08c58bb03f7e6",
           "checkDates": [
-            "2026-12-01"
+            "2026-12-03"
           ],
           "eventLinks": 3,
-          "bodyHash": "d58c0efde6c4bf4b08b7e2002c49bc308589656b9b69d2db6ca7cfaa2abd3c69",
-          "errors": [
-            "published-check-date-not-current"
-          ],
+          "bodyHash": "d9f4631790d7f3408e01a96521bdaa5f504eb5b8fcd9aee314b951f6d2fd9006",
+          "errors": [],
           "warnings": []
         }
       ],
-      "errors": [
-        "daily-publication-receipt-missing",
-        "Upcoming Sydney Course Dates — Updated Daily: published-check-date-not-current",
-        "Upcoming Sydney Advanced Open Water and Refresher Dates — Updated Daily: published-check-date-not-current",
-        "Upcoming Sydney Specialty Courses Dates — Updated Daily: published-check-date-not-current",
-        "Upcoming Sydney Rescue and First Aid Dates — Updated Daily: published-check-date-not-current",
-        "Upcoming Sydney Freediving, Mermaid and Avelo Dates — Updated Daily: published-check-date-not-current",
-        "Upcoming Sydney Professional and Technical Courses Dates — Updated Daily: published-check-date-not-current",
-        "Steadier buoyancy for underwater photos — Peak Performance Buoyancy dates: published-check-date-not-current",
-        "PADI Freediver in Sydney: published-check-date-not-current"
-      ],
+      "errors": [],
       "warnings": []
     },
     {
@@ -290,7 +262,6 @@
         }
       ],
       "errors": [
-        "daily-publication-receipt-missing",
         "Upcoming Abyss dive trips — dates and availability snapshot: published-check-date-not-current"
       ],
       "warnings": []
@@ -334,7 +305,6 @@
         }
       ],
       "errors": [
-        "daily-publication-receipt-missing",
         "Upcoming Shore dive dates — schedule snapshot: published-check-date-not-current"
       ],
       "warnings": []
@@ -438,7 +408,6 @@
         }
       ],
       "errors": [
-        "daily-publication-receipt-missing",
         "Upcoming beginner dive dates — shore, boat and trips: published-check-date-not-current",
         "Your first guided dive after certification: what happens and who helps: published-check-date-not-current",
         "Scuba equipment hire and the total cost of your dive: published-check-date-not-current",
@@ -487,7 +456,6 @@
         }
       ],
       "errors": [
-        "daily-publication-receipt-missing",
         "Upcoming Avelo Course Dates — Updated Daily: published-check-date-not-current",
         "Upcoming Avelo Course Dates — Updated Daily: published-date-section-expired"
       ],
@@ -500,6 +468,6 @@
   "delivery": {
     "issue": 57,
     "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/issues/57",
-    "action": "daily-deduplicated"
+    "action": "updated"
   }
 }
