@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-03T03:48:02.023+11:00",
+  "checkedAt": "2026-12-03T08:42:26.924+11:00",
   "localDate": "2026-12-03",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -83,6 +83,7 @@
         }
       ],
       "errors": [
+        "daily-publication-receipt-missing",
         "Upcoming Sydney boat dives — schedule snapshot: published-check-date-not-current"
       ],
       "warnings": [
@@ -223,22 +224,22 @@
       "key": "travel",
       "label": "Dive Travel",
       "state": "PASS",
-      "checkedAt": "2026-12-03T03:36:55.750+11:00",
+      "checkedAt": "2026-12-03T04:00:19.008+11:00",
       "count": 13,
       "publishedUniqueEventLinks": 13,
       "due": "11:00",
       "workflow": "sync-helpscout-travel.yml",
       "latestRun": {
-        "id": 46623518655,
+        "id": 46930435959,
         "event": "schedule",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/46623518655"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/46930435959"
       },
       "lastSuccessfulScheduledRun": {
-        "id": 46623518655,
-        "createdAt": "2026-12-01T10:08:10Z",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/46623518655"
+        "id": 46930435959,
+        "createdAt": "2026-12-02T16:59:30Z",
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/46930435959"
       },
       "articles": [
         {
@@ -250,7 +251,7 @@
             "2026-12-03"
           ],
           "eventLinks": 13,
-          "bodyHash": "379bdde423baf0952cd17d0b976a548ccb4efafffa7168e85e5813060ded7122",
+          "bodyHash": "24601e7876d76e89a0b7c45eccc6f6fd153ed4683c5373d63276064b6b37fcf0",
           "errors": [],
           "warnings": []
         }
