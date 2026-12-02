@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-03T01:37:00.677+11:00",
+  "checkedAt": "2026-12-03T02:04:02.843+11:00",
   "localDate": "2026-12-03",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -8,23 +8,23 @@
     {
       "key": "calendar",
       "label": "Sydney Dive Calendar",
-      "state": "FAIL",
-      "checkedAt": "2026-12-01",
-      "count": 73,
-      "publishedUniqueEventLinks": 73,
+      "state": "PASS",
+      "checkedAt": "2026-12-03",
+      "count": 74,
+      "publishedUniqueEventLinks": 74,
       "due": "08:00",
       "workflow": "sync-helpscout-calendar.yml",
       "latestRun": {
-        "id": 46609345537,
+        "id": 46909625465,
         "event": "schedule",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/46609345537"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/46909625465"
       },
       "lastSuccessfulScheduledRun": {
-        "id": 46609345537,
-        "createdAt": "2026-12-01T08:42:06Z",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/46609345537"
+        "id": 46909625465,
+        "createdAt": "2026-12-02T15:01:59Z",
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/46909625465"
       },
       "articles": [
         {
@@ -33,19 +33,15 @@
           "name": "Upcoming Sydney dive dates — schedule snapshot",
           "collectionId": "6ab98d4249f1bc2c6aefca54",
           "checkDates": [
-            "2026-12-01"
+            "2026-12-03"
           ],
-          "eventLinks": 73,
-          "bodyHash": "715e6783069d3783cbf11f25a21c02444705e5cb5a5a7dce79a31308b2bbbe1e",
-          "errors": [
-            "published-check-date-not-current"
-          ],
+          "eventLinks": 74,
+          "bodyHash": "7f09294b66cf6d546a8da27105867dd1b8ba4fedebb450b326a5dba8811e9b79",
+          "errors": [],
           "warnings": []
         }
       ],
-      "errors": [
-        "Upcoming Sydney dive dates — schedule snapshot: published-check-date-not-current"
-      ],
+      "errors": [],
       "warnings": []
     },
     {
@@ -448,6 +444,6 @@
   "delivery": {
     "issue": 57,
     "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/issues/57",
-    "action": "daily-deduplicated"
+    "action": "updated"
   }
 }
