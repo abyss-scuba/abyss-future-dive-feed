@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-03T03:23:30.461+11:00",
+  "checkedAt": "2026-12-03T03:48:02.023+11:00",
   "localDate": "2026-12-03",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -222,10 +222,10 @@
     {
       "key": "travel",
       "label": "Dive Travel",
-      "state": "FAIL",
-      "checkedAt": "2026-12-01T21:08:57.463+11:00",
-      "count": 12,
-      "publishedUniqueEventLinks": 12,
+      "state": "PASS",
+      "checkedAt": "2026-12-03T03:36:55.750+11:00",
+      "count": 13,
+      "publishedUniqueEventLinks": 13,
       "due": "11:00",
       "workflow": "sync-helpscout-travel.yml",
       "latestRun": {
@@ -247,19 +247,15 @@
           "name": "Upcoming Abyss dive trips — dates and availability snapshot",
           "collectionId": "6abc82e23be702ed269e3347",
           "checkDates": [
-            "2026-12-01"
+            "2026-12-03"
           ],
-          "eventLinks": 12,
-          "bodyHash": "950ad7ca1c4c9d39c229a29606b52b92952fd78f34c0d6b954c5b47e1e63f485",
-          "errors": [
-            "published-check-date-not-current"
-          ],
+          "eventLinks": 13,
+          "bodyHash": "379bdde423baf0952cd17d0b976a548ccb4efafffa7168e85e5813060ded7122",
+          "errors": [],
           "warnings": []
         }
       ],
-      "errors": [
-        "Upcoming Abyss dive trips — dates and availability snapshot: published-check-date-not-current"
-      ],
+      "errors": [],
       "warnings": []
     },
     {
@@ -402,16 +398,16 @@
       "due": "10:30",
       "workflow": "sync-helpscout-avelo.yml",
       "latestRun": {
-        "id": 46921828706,
+        "id": 46924133572,
         "event": "schedule",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/46921828706"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/46924133572"
       },
       "lastSuccessfulScheduledRun": {
-        "id": 46921828706,
-        "createdAt": "2026-12-02T16:02:31Z",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/46921828706"
+        "id": 46924133572,
+        "createdAt": "2026-12-02T16:17:14Z",
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/46924133572"
       },
       "articles": [
         {
@@ -438,6 +434,6 @@
   "delivery": {
     "issue": 57,
     "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/issues/57",
-    "action": "daily-deduplicated"
+    "action": "updated"
   }
 }
