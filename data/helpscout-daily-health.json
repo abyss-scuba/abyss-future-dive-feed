@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-04T05:22:40.734+11:00",
+  "checkedAt": "2026-12-04T05:35:28.596+11:00",
   "localDate": "2026-12-04",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -270,23 +270,23 @@
     {
       "key": "shore",
       "label": "Shore Diving",
-      "state": "WARN",
-      "checkedAt": "2026-12-03T01:36:24.519+11:00",
+      "state": "PASS",
+      "checkedAt": "2026-12-04T05:34:56.841+11:00",
       "count": 35,
       "publishedUniqueEventLinks": 35,
       "due": "07:00",
       "workflow": "sync-helpscout-shore.yml",
       "latestRun": {
-        "id": 46904322299,
+        "id": 47175094031,
         "event": "schedule",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/46904322299"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/47175094031"
       },
       "lastSuccessfulScheduledRun": {
-        "id": 46904322299,
-        "createdAt": "2026-12-02T14:35:15Z",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/46904322299"
+        "id": 47175094031,
+        "createdAt": "2026-12-03T18:33:14Z",
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/47175094031"
       },
       "articles": [
         {
@@ -295,20 +295,16 @@
           "name": "Upcoming Shore dive dates — schedule snapshot",
           "collectionId": "6abb22ad5c1e572f6ed8ba47",
           "checkDates": [
-            "2026-12-03"
+            "2026-12-04"
           ],
           "eventLinks": 35,
-          "bodyHash": "6b9707d122a0199a760122347af3059c3805ecc30d8ce55d08520e76bd2818b8",
+          "bodyHash": "6bd067b7b9b0e6af717354ac427f0c753eaef05fc004c8af74e7e20bb290f77e",
           "errors": [],
-          "warnings": [
-            "awaiting-todays-refresh"
-          ]
+          "warnings": []
         }
       ],
       "errors": [],
-      "warnings": [
-        "Upcoming Shore dive dates — schedule snapshot: awaiting-todays-refresh"
-      ]
+      "warnings": []
     },
     {
       "key": "beginner",
