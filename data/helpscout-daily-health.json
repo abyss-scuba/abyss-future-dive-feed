@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-05T10:25:42.317+11:00",
+  "checkedAt": "2026-12-05T10:37:57.261+11:00",
   "localDate": "2026-12-05",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -271,23 +271,23 @@
     {
       "key": "shore",
       "label": "Shore Diving",
-      "state": "FAIL",
-      "checkedAt": "2026-12-04T06:02:59.005+11:00",
-      "count": 35,
-      "publishedUniqueEventLinks": 35,
+      "state": "PASS",
+      "checkedAt": "2026-12-05T10:37:15.919+11:00",
+      "count": 34,
+      "publishedUniqueEventLinks": 34,
       "due": "07:00",
       "workflow": "sync-helpscout-shore.yml",
       "latestRun": {
-        "id": 47180463417,
+        "id": 47448059630,
         "event": "schedule",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/47180463417"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/47448059630"
       },
       "lastSuccessfulScheduledRun": {
-        "id": 47180463417,
-        "createdAt": "2026-12-03T19:01:53Z",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/47180463417"
+        "id": 47448059630,
+        "createdAt": "2026-12-04T23:36:12Z",
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/47448059630"
       },
       "articles": [
         {
@@ -296,20 +296,15 @@
           "name": "Upcoming Shore dive dates — schedule snapshot",
           "collectionId": "6abb22ad5c1e572f6ed8ba47",
           "checkDates": [
-            "2026-12-04"
+            "2026-12-05"
           ],
-          "eventLinks": 35,
-          "bodyHash": "56e35f3837c203e5b17f3bf8b9f9d4a25b855e677239f9b8db6a1f0cf13019ab",
-          "errors": [
-            "published-check-date-not-current"
-          ],
+          "eventLinks": 34,
+          "bodyHash": "92abad7aa24efccb9c53c0854b90ce878cd93748252b44a5bc61d6a87e99500a",
+          "errors": [],
           "warnings": []
         }
       ],
-      "errors": [
-        "daily-publication-receipt-missing",
-        "Upcoming Shore dive dates — schedule snapshot: published-check-date-not-current"
-      ],
+      "errors": [],
       "warnings": []
     },
     {
@@ -455,19 +450,18 @@
           "eventLinks": 0,
           "bodyHash": "fbd1412600be0317068d3316c48ca9844439d5cd4b1135b65aa003463ceb065b",
           "errors": [
+            "published-check-date-not-current",
             "published-date-section-expired"
           ],
-          "warnings": [
-            "awaiting-todays-refresh"
-          ]
+          "warnings": []
         }
       ],
       "errors": [
+        "daily-publication-receipt-missing",
+        "Upcoming Avelo Course Dates — Updated Daily: published-check-date-not-current",
         "Upcoming Avelo Course Dates — Updated Daily: published-date-section-expired"
       ],
-      "warnings": [
-        "Upcoming Avelo Course Dates — Updated Daily: awaiting-todays-refresh"
-      ]
+      "warnings": []
     }
   ],
   "monitorErrors": [],
