@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-05T10:57:31.085+11:00",
+  "checkedAt": "2026-12-05T11:08:43.747+11:00",
   "localDate": "2026-12-05",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -228,7 +228,7 @@
     {
       "key": "travel",
       "label": "Dive Travel",
-      "state": "WARN",
+      "state": "FAIL",
       "checkedAt": "2026-12-04T21:47:21.766+11:00",
       "count": 14,
       "publishedUniqueEventLinks": 14,
@@ -257,37 +257,38 @@
           ],
           "eventLinks": 14,
           "bodyHash": "b9f31f26bf3bed8a7f330760df470d0be4cd648b9e35c8ad7c1131ae3f979b13",
-          "errors": [],
-          "warnings": [
-            "awaiting-todays-refresh"
-          ]
+          "errors": [
+            "published-check-date-not-current"
+          ],
+          "warnings": []
         }
       ],
-      "errors": [],
-      "warnings": [
-        "Upcoming Abyss dive trips — dates and availability snapshot: awaiting-todays-refresh"
-      ]
+      "errors": [
+        "daily-publication-receipt-missing",
+        "Upcoming Abyss dive trips — dates and availability snapshot: published-check-date-not-current"
+      ],
+      "warnings": []
     },
     {
       "key": "shore",
       "label": "Shore Diving",
       "state": "PASS",
-      "checkedAt": "2026-12-05T10:37:15.919+11:00",
+      "checkedAt": "2026-12-05T11:08:18.327+11:00",
       "count": 34,
       "publishedUniqueEventLinks": 34,
       "due": "07:00",
       "workflow": "sync-helpscout-shore.yml",
       "latestRun": {
-        "id": 47448059630,
+        "id": 47452019304,
         "event": "schedule",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/47448059630"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/47452019304"
       },
       "lastSuccessfulScheduledRun": {
-        "id": 47448059630,
-        "createdAt": "2026-12-04T23:36:12Z",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/47448059630"
+        "id": 47452019304,
+        "createdAt": "2026-12-05T00:07:17Z",
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/47452019304"
       },
       "articles": [
         {
@@ -299,7 +300,7 @@
             "2026-12-05"
           ],
           "eventLinks": 34,
-          "bodyHash": "92abad7aa24efccb9c53c0854b90ce878cd93748252b44a5bc61d6a87e99500a",
+          "bodyHash": "7acb6b25261ff98d138a5e84f791e455d2a4d4f0d375e34af39abccd58153f2d",
           "errors": [],
           "warnings": []
         }
