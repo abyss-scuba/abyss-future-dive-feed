@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-06T12:49:39.620+11:00",
+  "checkedAt": "2026-12-06T13:07:11.910+11:00",
   "localDate": "2026-12-06",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -230,11 +230,11 @@
       "due": "11:00",
       "workflow": "sync-helpscout-travel.yml",
       "latestRun": {
-        "id": 47470855469,
+        "id": 47596248751,
         "event": "schedule",
         "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/47470855469"
+        "conclusion": "failure",
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/47596248751"
       },
       "lastSuccessfulScheduledRun": {
         "id": 47470855469,
@@ -262,7 +262,9 @@
         "daily-publication-receipt-missing",
         "Upcoming Abyss dive trips — dates and availability snapshot: published-check-date-not-current"
       ],
-      "warnings": []
+      "warnings": [
+        "latest-workflow-failure"
+      ]
     },
     {
       "key": "shore",
@@ -440,6 +442,6 @@
   "delivery": {
     "issue": 57,
     "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/issues/57",
-    "action": "daily-deduplicated"
+    "action": "updated"
   }
 }
