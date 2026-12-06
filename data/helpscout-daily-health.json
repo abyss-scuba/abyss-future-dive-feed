@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-07T10:22:16.499+11:00",
+  "checkedAt": "2026-12-07T10:37:58.902+11:00",
   "localDate": "2026-12-07",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -265,22 +265,22 @@
       "key": "shore",
       "label": "Shore Diving",
       "state": "PASS",
-      "checkedAt": "2026-12-07T10:01:18.355+11:00",
+      "checkedAt": "2026-12-07T10:37:18.536+11:00",
       "count": 32,
       "publishedUniqueEventLinks": 32,
       "due": "07:00",
       "workflow": "sync-helpscout-shore.yml",
       "latestRun": {
-        "id": 47713461310,
+        "id": 47717197243,
         "event": "schedule",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/47713461310"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/47717197243"
       },
       "lastSuccessfulScheduledRun": {
-        "id": 47713461310,
-        "createdAt": "2026-12-06T23:00:04Z",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/47713461310"
+        "id": 47717197243,
+        "createdAt": "2026-12-06T23:36:13Z",
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/47717197243"
       },
       "articles": [
         {
@@ -292,7 +292,7 @@
             "2026-12-07"
           ],
           "eventLinks": 32,
-          "bodyHash": "0e16fc7697f26ce635aa881140f4a8e7732f632a6ca49062be78f1cc4b15a3b9",
+          "bodyHash": "127ff70176ef6c94a47b64c50d6d531fe2f1a560cf7aa77211a8030860c8a384",
           "errors": [],
           "warnings": []
         }
@@ -424,19 +424,18 @@
           "eventLinks": 0,
           "bodyHash": "6278713ca9ab8b0c9d5f0b8772352a0b62721018f39c488bd87a52c9887f75d4",
           "errors": [
+            "published-check-date-not-current",
             "published-date-section-expired"
           ],
-          "warnings": [
-            "awaiting-todays-refresh"
-          ]
+          "warnings": []
         }
       ],
       "errors": [
+        "daily-publication-receipt-missing",
+        "Upcoming Avelo Course Dates — Updated Daily: published-check-date-not-current",
         "Upcoming Avelo Course Dates — Updated Daily: published-date-section-expired"
       ],
-      "warnings": [
-        "Upcoming Avelo Course Dates — Updated Daily: awaiting-todays-refresh"
-      ]
+      "warnings": []
     }
   ],
   "monitorErrors": [],
@@ -445,6 +444,6 @@
   "delivery": {
     "issue": 57,
     "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/issues/57",
-    "action": "daily-deduplicated"
+    "action": "updated"
   }
 }
