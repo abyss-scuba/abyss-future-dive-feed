@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-07T11:36:09.674+11:00",
+  "checkedAt": "2026-12-07T12:42:06.034+11:00",
   "localDate": "2026-12-07",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -390,23 +390,23 @@
     {
       "key": "avelo",
       "label": "Avelo Diving",
-      "state": "FAIL",
-      "checkedAt": "2026-12-06T12:26:19.536+11:00",
+      "state": "PASS",
+      "checkedAt": "2026-12-07T12:41:35.671+11:00",
       "count": 0,
       "publishedUniqueEventLinks": 0,
       "due": "10:30",
       "workflow": "sync-helpscout-avelo.yml",
       "latestRun": {
-        "id": 47594996533,
+        "id": 47730636268,
         "event": "schedule",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/47594996533"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/47730636268"
       },
       "lastSuccessfulScheduledRun": {
-        "id": 47594996533,
-        "createdAt": "2026-12-06T01:48:51Z",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/47594996533"
+        "id": 47730636268,
+        "createdAt": "2026-12-07T01:41:20Z",
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/47730636268"
       },
       "articles": [
         {
@@ -415,22 +415,15 @@
           "name": "Upcoming Avelo Course Dates — Updated Daily",
           "collectionId": "6abd97aa535b0034271deb9a",
           "checkDates": [
-            "2026-12-06"
+            "2026-12-07"
           ],
           "eventLinks": 0,
-          "bodyHash": "6278713ca9ab8b0c9d5f0b8772352a0b62721018f39c488bd87a52c9887f75d4",
-          "errors": [
-            "published-check-date-not-current",
-            "published-date-section-expired"
-          ],
+          "bodyHash": "e5d2140d4ff0de8aba25951aad7973705c649d002901d385b39323a22259698b",
+          "errors": [],
           "warnings": []
         }
       ],
-      "errors": [
-        "daily-publication-receipt-missing",
-        "Upcoming Avelo Course Dates — Updated Daily: published-check-date-not-current",
-        "Upcoming Avelo Course Dates — Updated Daily: published-date-section-expired"
-      ],
+      "errors": [],
       "warnings": []
     }
   ],
@@ -440,6 +433,6 @@
   "delivery": {
     "issue": 57,
     "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/issues/57",
-    "action": "daily-deduplicated"
+    "action": "updated"
   }
 }
