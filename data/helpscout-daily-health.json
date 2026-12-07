@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-07T13:17:50.490+11:00",
+  "checkedAt": "2026-12-07T13:51:49.311+11:00",
   "localDate": "2026-12-07",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -217,22 +217,22 @@
       "key": "travel",
       "label": "Dive Travel",
       "state": "PASS",
-      "checkedAt": "2026-12-07T13:17:10.303+11:00",
+      "checkedAt": "2026-12-07T13:51:05.817+11:00",
       "count": 14,
       "publishedUniqueEventLinks": 14,
       "due": "11:00",
       "workflow": "sync-helpscout-travel.yml",
       "latestRun": {
-        "id": 47734411770,
+        "id": 47738269360,
         "event": "schedule",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/47734411770"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/47738269360"
       },
       "lastSuccessfulScheduledRun": {
-        "id": 47734411770,
-        "createdAt": "2026-12-07T02:15:54Z",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/47734411770"
+        "id": 47738269360,
+        "createdAt": "2026-12-07T02:50:18Z",
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/47738269360"
       },
       "articles": [
         {
@@ -244,7 +244,7 @@
             "2026-12-07"
           ],
           "eventLinks": 14,
-          "bodyHash": "5c23d47b35babbabd1398fe8f2796ed7ad687996dd4c126a3cf49d2ea2d341af",
+          "bodyHash": "8138a62ac9bb8780a312f98a07644d76cf69b1436ed30bbd5d2962e02e129850",
           "errors": [],
           "warnings": []
         }
@@ -426,8 +426,7 @@
   "agentAnswerTests": "not performed by this monitor",
   "state": "PASS",
   "delivery": {
-    "issue": 57,
-    "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/issues/57",
-    "action": "recovered-and-closed"
+    "action": "no-new-failure",
+    "issue": null
   }
 }
