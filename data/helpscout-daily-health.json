@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-07T10:37:58.902+11:00",
+  "checkedAt": "2026-12-07T11:07:32.827+11:00",
   "localDate": "2026-12-07",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -8,23 +8,23 @@
     {
       "key": "calendar",
       "label": "Sydney Dive Calendar",
-      "state": "FAIL",
-      "checkedAt": "2026-12-06",
-      "count": 74,
-      "publishedUniqueEventLinks": 74,
+      "state": "PASS",
+      "checkedAt": "2026-12-07",
+      "count": 71,
+      "publishedUniqueEventLinks": 71,
       "due": "08:00",
       "workflow": "sync-helpscout-calendar.yml",
       "latestRun": {
-        "id": 47588050718,
+        "id": 47720111469,
         "event": "schedule",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/47588050718"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/47720111469"
       },
       "lastSuccessfulScheduledRun": {
-        "id": 47588050718,
-        "createdAt": "2026-12-06T00:29:55Z",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/47588050718"
+        "id": 47720111469,
+        "createdAt": "2026-12-07T00:05:48Z",
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/47720111469"
       },
       "articles": [
         {
@@ -33,20 +33,15 @@
           "name": "Upcoming Sydney dive dates — schedule snapshot",
           "collectionId": "6ab98d4249f1bc2c6aefca54",
           "checkDates": [
-            "2026-12-06"
+            "2026-12-07"
           ],
-          "eventLinks": 74,
-          "bodyHash": "f5a00ff81ed824a85d1cfbf6996dda20cb9750c5444441cba9bb4068dce34804",
-          "errors": [
-            "published-check-date-not-current"
-          ],
+          "eventLinks": 71,
+          "bodyHash": "2909653bcc5f967795a7c26352f3a4a7a168e67a517bd43738b2aad32e00d0cd",
+          "errors": [],
           "warnings": []
         }
       ],
-      "errors": [
-        "daily-publication-receipt-missing",
-        "Upcoming Sydney dive dates — schedule snapshot: published-check-date-not-current"
-      ],
+      "errors": [],
       "warnings": []
     },
     {
@@ -221,7 +216,7 @@
     {
       "key": "travel",
       "label": "Dive Travel",
-      "state": "WARN",
+      "state": "FAIL",
       "checkedAt": "2026-12-06T13:42:03.060+11:00",
       "count": 14,
       "publishedUniqueEventLinks": 14,
@@ -250,16 +245,17 @@
           ],
           "eventLinks": 14,
           "bodyHash": "0454e8df582fd64bffc4465702c4ff169b65847209e5e0356a9892d1ca2a5a54",
-          "errors": [],
-          "warnings": [
-            "awaiting-todays-refresh"
-          ]
+          "errors": [
+            "published-check-date-not-current"
+          ],
+          "warnings": []
         }
       ],
-      "errors": [],
-      "warnings": [
-        "Upcoming Abyss dive trips — dates and availability snapshot: awaiting-todays-refresh"
-      ]
+      "errors": [
+        "daily-publication-receipt-missing",
+        "Upcoming Abyss dive trips — dates and availability snapshot: published-check-date-not-current"
+      ],
+      "warnings": []
     },
     {
       "key": "shore",
