@@ -1,9 +1,9 @@
 {
-  "attemptedAt": "2026-12-06T12:26:19.536+11:00",
+  "attemptedAt": "2026-12-07T12:41:35.671+11:00",
   "status": "published-and-read-back",
-  "lastSuccessfulCheck": "2026-12-06T12:26:19.536+11:00",
-  "validUntil": "2026-12-07T07:30:00.000+11:00",
-  "localDate": "2026-12-06",
+  "lastSuccessfulCheck": "2026-12-07T12:41:35.671+11:00",
+  "validUntil": "2026-12-08T07:30:00.000+11:00",
+  "localDate": "2026-12-07",
   "futureCount": 0,
   "prices": {},
   "coverage": {
@@ -18,9 +18,7 @@
   "publication": {
     "articleId": "6abda0e0535b0034271debb5",
     "status": "published-and-read-back",
-    "textHash": "195a1cf2eef2e2bbd5b96f6137f9c48e1eb27abd5e02e6330cfb46d625a7cb3c"
+    "textHash": "fcef81c48df4d46834f55950150bd9bcc422c9ef41362bfec1fed359d8390512"
   },
-  "agentVerification": "pending internal Test",
-  "watchdogCheckedAt": "2026-12-06T12:49:11.762+11:00",
-  "watchdog": "current article verified"
+  "agentVerification": "pending internal Test"
 }
