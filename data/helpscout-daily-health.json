@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-09T15:32:13.405+11:00",
+  "checkedAt": "2026-12-09T15:42:57.022+11:00",
   "localDate": "2026-12-09",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -426,16 +426,16 @@
       "due": "10:30",
       "workflow": "sync-helpscout-avelo.yml",
       "latestRun": {
-        "id": 48229074549,
+        "id": 48230440250,
         "event": "schedule",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/48229074549"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/48230440250"
       },
       "lastSuccessfulScheduledRun": {
-        "id": 48229074549,
-        "createdAt": "2026-12-09T04:31:04Z",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/48229074549"
+        "id": 48230440250,
+        "createdAt": "2026-12-09T04:42:02Z",
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/48230440250"
       },
       "articles": [
         {
@@ -462,6 +462,6 @@
   "delivery": {
     "issue": 59,
     "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/issues/59",
-    "action": "updated"
+    "action": "daily-deduplicated"
   }
 }
