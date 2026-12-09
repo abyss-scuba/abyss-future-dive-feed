@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-08T22:54:13.548+11:00",
-  "localDate": "2026-12-08",
+  "checkedAt": "2026-12-09T11:37:54.726+11:00",
+  "localDate": "2026-12-09",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
   "sources": [
     {
       "key": "calendar",
       "label": "Sydney Dive Calendar",
-      "state": "PASS",
+      "state": "FAIL",
       "checkedAt": "2026-12-08",
       "count": 75,
       "publishedUniqueEventLinks": 75,
@@ -37,33 +37,38 @@
           ],
           "eventLinks": 75,
           "bodyHash": "7fc07c3f723c4849e31dcc340bf99a4647fcb8a065ece761ab7fed9e4cc9a178",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         }
       ],
-      "errors": [],
+      "errors": [
+        "daily-publication-receipt-missing",
+        "Upcoming Sydney dive dates — schedule snapshot: published-check-date-not-current"
+      ],
       "warnings": []
     },
     {
       "key": "boat",
       "label": "Boat Diving",
       "state": "PASS",
-      "checkedAt": "2026-12-08T14:45:08.128+11:00",
-      "count": 49,
-      "publishedUniqueEventLinks": 49,
+      "checkedAt": "2026-12-09T11:37:28.772+11:00",
+      "count": 50,
+      "publishedUniqueEventLinks": 50,
       "due": "04:00",
       "workflow": "sync-helpscout-boat.yml",
       "latestRun": {
-        "id": 47981118256,
+        "id": 48197539081,
         "event": "schedule",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/47981118256"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/48197539081"
       },
       "lastSuccessfulScheduledRun": {
-        "id": 47981118256,
-        "createdAt": "2026-12-08T03:44:09Z",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/47981118256"
+        "id": 48197539081,
+        "createdAt": "2026-12-09T00:36:30Z",
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/48197539081"
       },
       "articles": [
         {
@@ -72,10 +77,10 @@
           "name": "Upcoming Sydney boat dives — schedule snapshot",
           "collectionId": "6abb75219dcaab7ce64c5880",
           "checkDates": [
-            "2026-12-08"
+            "2026-12-09"
           ],
-          "eventLinks": 49,
-          "bodyHash": "f742464e2a3c0f1064bccb1a4f8a98b27163af9ae945d6094e91813ab3ecbda7",
+          "eventLinks": 50,
+          "bodyHash": "bc0bddbf1a4dc10c7d5748faa1015b528905ca7eadd457dc872fec47afc69fb0",
           "errors": [],
           "warnings": []
         }
@@ -115,7 +120,9 @@
           ],
           "eventLinks": 23,
           "bodyHash": "ac41256fd4e8c02e849163d9a3369d13d8f23402d609399702f0a6205227baff",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         },
         {
@@ -128,7 +135,9 @@
           ],
           "eventLinks": 22,
           "bodyHash": "6e81acc445ba5d8763bbae654b5bb71847657159713460d17e12d717f2df9ab8",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         },
         {
@@ -141,7 +150,9 @@
           ],
           "eventLinks": 20,
           "bodyHash": "8c5dedd740113405af2b2f4cdc98762b9415befa8700a1a65a7769246ba85598",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         },
         {
@@ -154,7 +165,9 @@
           ],
           "eventLinks": 12,
           "bodyHash": "965687ce8c6b62d4f7e7f8c5bd0263733bf8a7a4ef670c11d2bed9a1e99ed0d0",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         },
         {
@@ -167,7 +180,9 @@
           ],
           "eventLinks": 5,
           "bodyHash": "4ccec9bd5866c030702f5a18f4f54ae120b4cc2f04be9600e3ce52e8a13276c6",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         },
         {
@@ -180,7 +195,9 @@
           ],
           "eventLinks": 12,
           "bodyHash": "e6c38b5d6a1c497f0b18c72b28d17cd373b921692ed1fb24679ac1d1addbd5ef",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         },
         {
@@ -193,7 +210,9 @@
           ],
           "eventLinks": 3,
           "bodyHash": "ff03252c12ae21885a29e1da7c0826f488523e256256eac4711803f7d286ed2a",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         },
         {
@@ -206,12 +225,23 @@
           ],
           "eventLinks": 3,
           "bodyHash": "32cc69b26816e002feddd40496940fd2a796d37fdfeecd44ced900b477d48120",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         }
       ],
       "errors": [
-        "receipt-not-successful"
+        "daily-publication-receipt-missing",
+        "receipt-not-successful",
+        "Upcoming Sydney Course Dates — Updated Daily: published-check-date-not-current",
+        "Upcoming Sydney Advanced Open Water and Refresher Dates — Updated Daily: published-check-date-not-current",
+        "Upcoming Sydney Specialty Courses Dates — Updated Daily: published-check-date-not-current",
+        "Upcoming Sydney Rescue and First Aid Dates — Updated Daily: published-check-date-not-current",
+        "Upcoming Sydney Freediving, Mermaid and Avelo Dates — Updated Daily: published-check-date-not-current",
+        "Upcoming Sydney Professional and Technical Courses Dates — Updated Daily: published-check-date-not-current",
+        "Steadier buoyancy for underwater photos — Peak Performance Buoyancy dates: published-check-date-not-current",
+        "PADI Freediver in Sydney: published-check-date-not-current"
       ],
       "warnings": [
         "latest-workflow-failure"
@@ -220,7 +250,7 @@
     {
       "key": "travel",
       "label": "Dive Travel",
-      "state": "PASS",
+      "state": "FAIL",
       "checkedAt": "2026-12-08T18:15:34.189+11:00",
       "count": 14,
       "publishedUniqueEventLinks": 14,
@@ -249,17 +279,22 @@
           ],
           "eventLinks": 14,
           "bodyHash": "5236e2c413fd40ab7c58059aa973a6b9360fda28d369f5239be614ccc460f7c2",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         }
       ],
-      "errors": [],
+      "errors": [
+        "daily-publication-receipt-missing",
+        "Upcoming Abyss dive trips — dates and availability snapshot: published-check-date-not-current"
+      ],
       "warnings": []
     },
     {
       "key": "shore",
       "label": "Shore Diving",
-      "state": "PASS",
+      "state": "FAIL",
       "checkedAt": "2026-12-08T16:47:20.709+11:00",
       "count": 33,
       "publishedUniqueEventLinks": 33,
@@ -288,17 +323,22 @@
           ],
           "eventLinks": 33,
           "bodyHash": "c27f45c09f5802c44f4aca1cdfc32bdb1cff02ef67bc8371500cf46bad0b61c6",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         }
       ],
-      "errors": [],
+      "errors": [
+        "daily-publication-receipt-missing",
+        "Upcoming Shore dive dates — schedule snapshot: published-check-date-not-current"
+      ],
       "warnings": []
     },
     {
       "key": "beginner",
       "label": "Beginner Dive Calendar",
-      "state": "PASS",
+      "state": "FAIL",
       "checkedAt": "2026-12-08T05:17:16.911Z",
       "count": 101,
       "publishedUniqueEventLinks": 101,
@@ -327,7 +367,9 @@
           ],
           "eventLinks": 101,
           "bodyHash": "1269bedb085646571e2554162f97233cfb09d48b12cae5fd0f93b3c5e78a384f",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         },
         {
@@ -340,7 +382,9 @@
           ],
           "eventLinks": 2,
           "bodyHash": "460a3f4e7991c4af2ae4709de98e25be0ded565a6bd394127f56cd5ecd524c53",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         },
         {
@@ -353,7 +397,9 @@
           ],
           "eventLinks": 1,
           "bodyHash": "55d81f308c07666d628240ea4a1ba72ba5312294a9a1a9771cb8c305158fa625",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         },
         {
@@ -366,7 +412,9 @@
           ],
           "eventLinks": 1,
           "bodyHash": "e90427d95291f23951f1c3001417b047ff07539e2678f719c71973d00a848697",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         },
         {
@@ -379,17 +427,26 @@
           ],
           "eventLinks": 1,
           "bodyHash": "891c28e9ac82f28c533b660c12c5806f7c6a32937d4fc103eeb0c9cec8090a8c",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current"
+          ],
           "warnings": []
         }
       ],
-      "errors": [],
+      "errors": [
+        "daily-publication-receipt-missing",
+        "Upcoming beginner dive dates — shore, boat and trips: published-check-date-not-current",
+        "Your first guided dive after certification: what happens and who helps: published-check-date-not-current",
+        "Scuba equipment hire and the total cost of your dive: published-check-date-not-current",
+        "Nervous about your next dive? Support, pace and extra help: published-check-date-not-current",
+        "Can I join a Sydney guided dive without bringing a buddy?: published-check-date-not-current"
+      ],
       "warnings": []
     },
     {
       "key": "avelo",
       "label": "Avelo Diving",
-      "state": "PASS",
+      "state": "FAIL",
       "checkedAt": "2026-12-08T17:38:09.968+11:00",
       "count": 0,
       "publishedUniqueEventLinks": 0,
@@ -418,11 +475,18 @@
           ],
           "eventLinks": 0,
           "bodyHash": "85331abe330a8cf971cd189a5ff9fc80da9f4c3d1a3b63813b3ef1833df0d144",
-          "errors": [],
+          "errors": [
+            "published-check-date-not-current",
+            "published-date-section-expired"
+          ],
           "warnings": []
         }
       ],
-      "errors": [],
+      "errors": [
+        "daily-publication-receipt-missing",
+        "Upcoming Avelo Course Dates — Updated Daily: published-check-date-not-current",
+        "Upcoming Avelo Course Dates — Updated Daily: published-date-section-expired"
+      ],
       "warnings": []
     }
   ],
@@ -432,6 +496,6 @@
   "delivery": {
     "issue": 59,
     "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/issues/59",
-    "action": "daily-deduplicated"
+    "action": "updated"
   }
 }
