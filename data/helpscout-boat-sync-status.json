@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T16:00:14.657+11:00",
+  "checkedAt": "2026-12-10T16:12:53.891+11:00",
   "eventCount": 50,
   "technicalCount": 6,
   "sealCount": 0,
@@ -9,7 +9,7 @@
   "dryRun": false,
   "sourceOnly": false,
   "publication": {
-    "status": "updated",
+    "status": "unchanged",
     "count": 50
   }
 }
