@@ -1,6 +1,6 @@
 {
-  "attemptedAt": "2026-12-10T19:42:28.135+11:00",
-  "status": "published-and-read-back",
+  "attemptedAt": "2026-12-11T20:57:46.335+11:00",
+  "status": "failed-last-good-preserved",
   "lastSuccessfulCheck": "2026-12-10T19:42:28.135+11:00",
   "validUntil": "2026-12-11T07:30:00.000+11:00",
   "localDate": "2026-12-10",
@@ -20,7 +20,10 @@
     "status": "published-and-read-back",
     "textHash": "9ef7dc1b7bca84913c8cfbceb7e7e6bb9b488fc3433283189753ae9bf1dce608"
   },
-  "agentVerification": "pending internal Test",
+  "agentVerification": "not verified",
   "watchdogCheckedAt": "2026-12-10T19:56:02.031+11:00",
-  "watchdog": "current article verified"
+  "watchdog": "current article verified",
+  "error": "Avelo collection identity/privacy mismatch",
+  "stale": true,
+  "fallbackError": "Avelo collection identity/privacy mismatch"
 }
