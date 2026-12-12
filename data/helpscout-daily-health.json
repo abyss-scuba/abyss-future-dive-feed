@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-12T18:01:24.691+11:00",
+  "checkedAt": "2026-12-12T18:13:12.691+11:00",
   "localDate": "2026-12-12",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -48,22 +48,22 @@
       "key": "boat",
       "label": "Boat Diving",
       "state": "PASS",
-      "checkedAt": "2026-12-12T18:00:56.171+11:00",
+      "checkedAt": "2026-12-12T18:12:34.658+11:00",
       "count": 52,
       "publishedUniqueEventLinks": 52,
       "due": "04:00",
       "workflow": "sync-helpscout-boat.yml",
       "latestRun": {
-        "id": 48944527795,
+        "id": 48945594063,
         "event": "schedule",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/48944527795"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/48945594063"
       },
       "lastSuccessfulScheduledRun": {
-        "id": 48944527795,
-        "createdAt": "2026-12-12T06:59:48Z",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/48944527795"
+        "id": 48945594063,
+        "createdAt": "2026-12-12T07:11:31Z",
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/48945594063"
       },
       "articles": [
         {
@@ -509,6 +509,6 @@
   "delivery": {
     "issue": 59,
     "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/issues/59",
-    "action": "updated"
+    "action": "daily-deduplicated"
   }
 }
