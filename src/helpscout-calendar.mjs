@@ -196,6 +196,9 @@ export function renderArticle(snapshot) {
     `<p>Schedule snapshot checked ${html(date(checkedAt.setZone(ZONE)))} Sydney time. These are ${events.length} listed events from ${html(date(first))} to ${html(date(last))} drawn from Abyss course, trip and charter listings. Times below are Sydney local time. Dates, times, sites and trip details can change. Follow each event link to confirm current details and places before booking. This article is a schedule snapshot, not live availability or a suitability assessment.</p>`,
     '<p>You are already on the Sydney Dive Calendar page. Use Filter Dives on this page to narrow the schedule. Open a listed event link below to check current places and book. If you are unsure which event fits your certification, experience, equipment or travel plans, ask the dive team in chat.</p>'
   ];
+  if (snapshot.calendar?.matched) {
+    parts.push("<p>The Sydney Dive Calendar and the booking listings were checked together for near-term departures. The dive count applies only to the exact departure shown. One departure can include two dives. Where a count is missing, check that departure’s booking details. A missing date does not establish that the shop is closed.</p>");
+  }
   let month = "";
   let day = "";
   for (const event of events) {
@@ -215,7 +218,13 @@ export function renderArticle(snapshot) {
     const ends = event.endDate !== event.startDate
       ? ` · ends ${html(DateTime.fromISO(event.endDate, { zone: ZONE }).setLocale("en-AU").toFormat("dd LLL yyyy"))}` : "";
     const description = event.description ? ` — ${html(event.description)}` : "";
-    parts.push(`<li>${html(event.startTime)} · <a href="${html(event.bookingUrl)}">${html(event.title)}</a> (${html(event.category)})${ends}${description}</li>`);
+    // Keep enough context beside each title for an individual search excerpt.
+    const localStart = DateTime.fromISO(event.startDate + "T" + event.startTime, { zone: ZONE, locale:"en-AU" });
+    const localTime = event.startTime === "12:00" ? "12 pm (noon)" : localStart.toFormat("h:mm a").toLowerCase();
+    const when = event.kind === "charter" ? ` · ${html(fullDate(start))} at ${html(localTime)}` : "";
+    const format = event.diveCount === 2 ? " · Double Boat Dive (two dives on this departure)"
+      : event.diveCount === 1 ? " · Single Boat Dive (one dive on this departure)" : "";
+    parts.push(`<li>${html(event.startTime)} · <a href="${html(event.bookingUrl)}">${html(event.title)}</a> (${html(event.category)})${when}${format}${ends}${description}</li>`);
   }
   if (day) parts.push("</ul>");
   parts.push(`<p>Source: Abyss course, travel and charter listings.${excluded.length ? ` ${excluded.length} row${excluded.length === 1 ? "" : "s"} with contradictory or incomplete event details ${excluded.length === 1 ? "was" : "were"} omitted; ask the dive team if you cannot find an event.` : ""}</p>`);

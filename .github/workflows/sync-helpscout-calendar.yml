@@ -11,13 +11,14 @@ on:
   schedule:
     - cron: '7 5 * * *'
       timezone: 'Australia/Sydney'
-    - cron: '37 5 * * *'
+    - cron: '7 17 * * *'
       timezone: 'Australia/Sydney'
   push:
     branches: [main]
     paths:
       - '.github/workflows/sync-helpscout-calendar.yml'
       - 'src/helpscout-calendar.mjs'
+      - 'src/sydney-calendar-feed.mjs'
       - 'scripts/sync-helpscout-calendar.mjs'
 
 permissions:
@@ -47,7 +48,7 @@ jobs:
       - run: npm ci
       - run: npx playwright install --with-deps chromium
       - run: npm test
-      - name: Read Beacon widgets and check or update the Help Scout article
+      - name: Check Sydney calendar JSON, booking listings and Help Scout article
         run: npm run sync:helpscout
         env:
           HELP_SCOUT_DOCS_API_KEY: ${{ secrets.HELP_SCOUT_DOCS_API_KEY }}

@@ -4,6 +4,8 @@ import { chromium } from "playwright";
 import { DateTime } from "luxon";
 import { SOURCES, ZONE, buildSnapshot, deduplicateWidgetRows, renderArticle, updateHelpScoutArticle } from "../src/helpscout-calendar.mjs";
 
+import { addPublicCalendar } from "../src/sydney-calendar-feed.mjs";
+
 const SOURCE_URL = "https://www.abyss.com.au/beacon";
 const TIMEOUT = 90_000;
 const MAX_PAGES = 10;
@@ -160,14 +162,18 @@ async function main() {
       await fs.mkdir("diagnostics", { recursive: true });
       await fs.writeFile("diagnostics/helpscout-calendar-conflicts.json", JSON.stringify(conflicts, null, 2));
     }
-    const snapshot = buildSnapshot(raw, DateTime.now().setZone(ZONE), { preExcluded });
+    const checked = buildSnapshot(raw, DateTime.now().setZone(ZONE), { preExcluded });
+    const snapshot = await addPublicCalendar(checked);
+    console.log("Calendar sources:", JSON.stringify(snapshot.calendar));
+    if (!snapshot.calendar.matched) console.warn("::warning::Shared calendar unavailable or no exact matches. Using the validated DS360 schedule only.");
+    if (snapshot.calendar.faresChecked && !snapshot.calendar.diveCounts) console.warn("::warning::Boat fare formats could not be confirmed for this run.");
     console.log(`Validated ${snapshot.events.length} events; omitted ${snapshot.excluded.length} inconsistent rows`);
     await fs.mkdir("diagnostics", { recursive: true });
     await fs.writeFile("diagnostics/helpscout-calendar-candidate.html", renderArticle(snapshot));
     await fs.writeFile("diagnostics/helpscout-calendar-summary.json", JSON.stringify({
       checkedAt: snapshot.checkedAt.toISO(), eventCount: snapshot.events.length,
       firstDate: snapshot.events[0].startDate, lastDate: snapshot.events.at(-1).startDate,
-      omitted: snapshot.excluded
+      calendar: snapshot.calendar, omitted: snapshot.excluded
     }, null, 2));
     if (DRY_RUN) {
       const result = await updateHelpScoutArticle(snapshot, process.env.HELP_SCOUT_DOCS_API_KEY, fetch, { dryRun: true });
@@ -179,6 +185,8 @@ async function main() {
     await fs.mkdir("data", { recursive: true });
     await fs.writeFile("data/helpscout-calendar-sync-status.json", `${JSON.stringify({
       checkedOn: snapshot.checkedAt.toISODate(),
+      checkedAt: snapshot.checkedAt.toISO(),
+      calendar: snapshot.calendar,
       eventCount: snapshot.events.length,
       firstDate: snapshot.events[0].startDate,
       lastDate: snapshot.events.at(-1).startDate,
