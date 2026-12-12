@@ -1,15 +1,15 @@
 {
-  "checkedAt": "2026-12-11T18:16:23.272+11:00",
-  "eventCount": 54,
-  "technicalCount": 8,
+  "checkedAt": "2026-12-12T18:00:56.171+11:00",
+  "eventCount": 52,
+  "technicalCount": 7,
   "sealCount": 0,
   "unguidedCount": 0,
-  "firstDate": "2026-12-11",
+  "firstDate": "2026-12-12",
   "lastDate": "2027-02-28",
   "dryRun": false,
   "sourceOnly": false,
   "publication": {
-    "status": "unchanged",
-    "count": 54
+    "status": "updated",
+    "count": 52
   }
 }
