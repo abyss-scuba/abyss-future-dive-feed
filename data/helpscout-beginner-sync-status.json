@@ -1,8 +1,8 @@
 {
   "status": "updated-and-verified",
-  "checkedAt": "2026-12-14T06:36:23.453Z",
-  "publishedAt": "2026-12-14T06:37:09.633Z",
-  "expiresAt": "2026-12-15T18:36:23.453Z",
+  "checkedAt": "2026-12-15T12:54:13.894Z",
+  "publishedAt": "2026-12-15T12:55:01.030Z",
+  "expiresAt": "2026-12-17T00:54:13.894Z",
   "counts": {
     "shore": 32,
     "boat": 49,
@@ -22,27 +22,27 @@
     "articleId": "6abf6f632bd8064b0717cab1",
     "articleTitle": "Upcoming beginner dive dates — shore, boat and trips"
   },
-  "textHash": "3a1db6dd378f076ef3cc8ff17a8c06a91754bf897d47cc0b6847c32f009ea5e0",
+  "textHash": "d26e0ccff4c26a5900a0fc8f2c46f5cc0578bf18f1788c8641cf69d36c298970",
   "firstDiveRecommendations": {
     "status": "updated-and-verified",
     "articleId": "6abf733d3be702ed269e3fa6",
-    "checkedAt": "2026-12-14T06:36:23.453Z",
-    "expiresAt": "2026-12-15T18:36:23.453Z",
+    "checkedAt": "2026-12-15T12:54:13.894Z",
+    "expiresAt": "2026-12-17T00:54:13.894Z",
     "selectedEventIds": [
       "100053644"
     ],
-    "bodyHash": "de171f8420c465b3a4e1da603ace1ed19f6ec2e980335a83d75226b25af4d0a1",
+    "bodyHash": "f2318bea5aba050c68c6bf3bd94d5b6a6b68223fe4186b9d34b9e36694f9005d",
     "metadataUnchanged": true
   },
   "firstAnswerOptions": {
-    "checkedAt": "2026-12-14T06:36:23.453Z",
-    "expiresAt": "2026-12-15T18:36:23.453Z",
+    "checkedAt": "2026-12-15T12:54:13.894Z",
+    "expiresAt": "2026-12-17T00:54:13.894Z",
     "results": [
       {
         "id": "6abf76557cdaed3f1efa5fa0",
         "number": 429,
         "status": "updated-and-verified",
-        "bodyHash": "9bb51c330917bb772c40428481110fb4f26fa08ededefe6a13950d7d62ac342b",
+        "bodyHash": "3d240afff368453a8b5be4d18b85e21a2ebfbbee4f46802e9a885eb492214df9",
         "originalContentUnchanged": true,
         "reviewedConversationalCleanup": false,
         "metadataUnchanged": true
@@ -51,7 +51,7 @@
         "id": "6abf7841c3e570044c28921f",
         "number": 430,
         "status": "updated-and-verified",
-        "bodyHash": "184d4e556c0ec9d0077f589e3957aef9316c58ae6765edaeed9114c1745b4e08",
+        "bodyHash": "b8c9eb33a7d4a615b2270948f091dc3bf01f162542726c7c9273c0981b373a42",
         "originalContentUnchanged": true,
         "reviewedConversationalCleanup": false,
         "metadataUnchanged": true
@@ -60,7 +60,7 @@
         "id": "6ab992784b37f75b5ff65c3e",
         "number": 276,
         "status": "updated-and-verified",
-        "bodyHash": "6c2d003880fe864921b1d08fb877a47060522408fc87cb9c5dd7046ebc88f95d",
+        "bodyHash": "22838b29de6bfd8407e870d48dd39509db3a522f238a28df1f704083e0ea874e",
         "originalContentUnchanged": true,
         "reviewedConversationalCleanup": false,
         "metadataUnchanged": true
