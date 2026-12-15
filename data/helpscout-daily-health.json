@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T02:40:23.574+11:00",
+  "checkedAt": "2026-12-16T06:38:41.120+11:00",
   "localDate": "2026-12-16",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -47,7 +47,7 @@
     {
       "key": "boat",
       "label": "Boat Diving",
-      "state": "WARN",
+      "state": "FAIL",
       "checkedAt": "2026-12-15T22:39:08.792+11:00",
       "count": 49,
       "publishedUniqueEventLinks": 49,
@@ -76,16 +76,17 @@
           ],
           "eventLinks": 49,
           "bodyHash": "96528c4e95e25b78ab3e9081f7c0d4319a855d5227036b113ce5c35ba668f0c4",
-          "errors": [],
-          "warnings": [
-            "awaiting-todays-refresh"
-          ]
+          "errors": [
+            "published-check-date-not-current"
+          ],
+          "warnings": []
         }
       ],
-      "errors": [],
-      "warnings": [
-        "Upcoming Sydney boat dives — schedule snapshot: awaiting-todays-refresh"
-      ]
+      "errors": [
+        "daily-publication-receipt-missing",
+        "Upcoming Sydney boat dives — schedule snapshot: published-check-date-not-current"
+      ],
+      "warnings": []
     },
     {
       "key": "courses",
@@ -484,6 +485,6 @@
   "delivery": {
     "issue": 59,
     "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/issues/59",
-    "action": "daily-deduplicated"
+    "action": "updated"
   }
 }
