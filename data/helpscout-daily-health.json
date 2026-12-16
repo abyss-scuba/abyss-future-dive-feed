@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T13:15:53.117+11:00",
+  "checkedAt": "2026-12-16T17:57:24.283+11:00",
   "localDate": "2026-12-16",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -47,23 +47,23 @@
     {
       "key": "boat",
       "label": "Boat Diving",
-      "state": "FAIL",
-      "checkedAt": "2026-12-15T22:39:08.792+11:00",
+      "state": "PASS",
+      "checkedAt": "2026-12-16T17:56:57.718+11:00",
       "count": 49,
       "publishedUniqueEventLinks": 49,
       "due": "04:00",
       "workflow": "sync-helpscout-boat.yml",
       "latestRun": {
-        "id": 49531233202,
+        "id": 49739180927,
         "event": "schedule",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/49531233202"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/49739180927"
       },
       "lastSuccessfulScheduledRun": {
-        "id": 49531233202,
-        "createdAt": "2026-12-15T11:38:00Z",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/49531233202"
+        "id": 49739180927,
+        "createdAt": "2026-12-16T06:56:10Z",
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/49739180927"
       },
       "articles": [
         {
@@ -72,20 +72,15 @@
           "name": "Upcoming Sydney boat dives — schedule snapshot",
           "collectionId": "6abb75219dcaab7ce64c5880",
           "checkDates": [
-            "2026-12-15"
+            "2026-12-16"
           ],
           "eventLinks": 49,
-          "bodyHash": "96528c4e95e25b78ab3e9081f7c0d4319a855d5227036b113ce5c35ba668f0c4",
-          "errors": [
-            "published-check-date-not-current"
-          ],
+          "bodyHash": "25517033a4a6a91eda2229d6f787f05e0fd3b9784d63f20d28e6f26cde569f49",
+          "errors": [],
           "warnings": []
         }
       ],
-      "errors": [
-        "daily-publication-receipt-missing",
-        "Upcoming Sydney boat dives — schedule snapshot: published-check-date-not-current"
-      ],
+      "errors": [],
       "warnings": []
     },
     {
