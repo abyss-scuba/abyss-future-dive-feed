@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T07:23:01.307+11:00",
+  "checkedAt": "2026-12-16T13:15:53.117+11:00",
   "localDate": "2026-12-16",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -9,22 +9,22 @@
       "key": "calendar",
       "label": "Sydney Dive Calendar",
       "state": "PASS",
-      "checkedAt": "2026-12-16T00:51:48.745+11:00",
+      "checkedAt": "2026-12-16T13:14:47.883+11:00",
       "count": 81,
       "publishedUniqueEventLinks": 81,
       "due": "08:00",
       "workflow": "sync-helpscout-calendar.yml",
       "latestRun": {
-        "id": 49555496884,
+        "id": 49699574664,
         "event": "schedule",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/49555496884"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/49699574664"
       },
       "lastSuccessfulScheduledRun": {
-        "id": 49555496884,
-        "createdAt": "2026-12-15T13:50:35Z",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/49555496884"
+        "id": 49699574664,
+        "createdAt": "2026-12-16T02:13:25Z",
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/49699574664"
       },
       "articles": [
         {
@@ -472,6 +472,7 @@
         }
       ],
       "errors": [
+        "daily-publication-receipt-missing",
         "Upcoming Avelo Course Dates — Updated Daily: published-check-date-not-current",
         "Upcoming Avelo Course Dates — Updated Daily: published-date-section-expired"
       ],
