@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-18T06:16:16.122+11:00",
+  "checkedAt": "2026-12-18T06:52:23.412+11:00",
   "localDate": "2026-12-18",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -97,11 +97,11 @@
       "due": "07:00",
       "workflow": "sync-helpscout-courses.yml",
       "latestRun": {
-        "id": 49931057745,
+        "id": 50142933851,
         "event": "schedule",
         "status": "completed",
         "conclusion": "failure",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/49931057745"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/50142933851"
       },
       "lastSuccessfulScheduledRun": {
         "id": 47987176456,
