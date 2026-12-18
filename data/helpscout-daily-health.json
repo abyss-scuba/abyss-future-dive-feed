@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T08:09:16.404+11:00",
+  "checkedAt": "2026-12-19T08:18:43.706+11:00",
   "localDate": "2026-12-19",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -310,22 +310,22 @@
       "key": "shore",
       "label": "Shore Diving",
       "state": "PASS",
-      "checkedAt": "2026-12-19T07:54:18.797+11:00",
+      "checkedAt": "2026-12-19T08:18:04.034+11:00",
       "count": 27,
       "publishedUniqueEventLinks": 27,
       "due": "07:00",
       "workflow": "sync-helpscout-shore.yml",
       "latestRun": {
-        "id": 50386180717,
+        "id": 50390208211,
         "event": "schedule",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/50386180717"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/50390208211"
       },
       "lastSuccessfulScheduledRun": {
-        "id": 50386180717,
-        "createdAt": "2026-12-18T20:53:19Z",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/50386180717"
+        "id": 50390208211,
+        "createdAt": "2026-12-18T21:17:06Z",
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/50390208211"
       },
       "articles": [
         {
@@ -337,7 +337,7 @@
             "2026-12-19"
           ],
           "eventLinks": 27,
-          "bodyHash": "e87de672e29a5e3459f1e1b7a51c93912536622f7b3d52d038885ab3ec666a96",
+          "bodyHash": "c04b7004883fb3bcf2665f0c970e468c6853b19c84acfad518e909d786126c66",
           "errors": [],
           "warnings": []
         }
