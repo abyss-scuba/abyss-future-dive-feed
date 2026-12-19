@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T10:15:25.965+11:00",
+  "checkedAt": "2026-12-20T10:46:20.730+11:00",
   "localDate": "2026-12-20",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -261,23 +261,23 @@
     {
       "key": "travel",
       "label": "Dive Travel",
-      "state": "WARN",
-      "checkedAt": "2026-12-19T11:51:57.139+11:00",
+      "state": "PASS",
+      "checkedAt": "2026-12-20T10:45:20.249+11:00",
       "count": 14,
       "publishedUniqueEventLinks": 14,
       "due": "11:00",
       "workflow": "sync-helpscout-travel.yml",
       "latestRun": {
-        "id": 50421098399,
+        "id": 50555288519,
         "event": "schedule",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/50421098399"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/50555288519"
       },
       "lastSuccessfulScheduledRun": {
-        "id": 50421098399,
-        "createdAt": "2026-12-19T00:51:10Z",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/50421098399"
+        "id": 50555288519,
+        "createdAt": "2026-12-19T23:43:51Z",
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/50555288519"
       },
       "articles": [
         {
@@ -286,20 +286,16 @@
           "name": "Upcoming Abyss dive trips — dates and availability snapshot",
           "collectionId": "6abc82e23be702ed269e3347",
           "checkDates": [
-            "2026-12-19"
+            "2026-12-20"
           ],
           "eventLinks": 14,
-          "bodyHash": "49736fe5079da6bafa1376b996c2bb86776ea527b2ef1b6c84213f5b26384c4a",
+          "bodyHash": "4d1e0aa00ccb44e446d4c7844093d92192327d5c807adda4e0020c051061113b",
           "errors": [],
-          "warnings": [
-            "awaiting-todays-refresh"
-          ]
+          "warnings": []
         }
       ],
       "errors": [],
-      "warnings": [
-        "Upcoming Abyss dive trips — dates and availability snapshot: awaiting-todays-refresh"
-      ]
+      "warnings": []
     },
     {
       "key": "shore",
@@ -467,6 +463,7 @@
         }
       ],
       "errors": [
+        "daily-publication-receipt-missing",
         "Upcoming Avelo Course Dates — Updated Daily: published-check-date-not-current",
         "Upcoming Avelo Course Dates — Updated Daily: published-date-section-expired"
       ],
@@ -481,6 +478,6 @@
   "delivery": {
     "issue": 59,
     "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/issues/59",
-    "action": "daily-deduplicated"
+    "action": "updated"
   }
 }
