@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T06:56:48.932+11:00",
+  "checkedAt": "2026-12-20T07:01:13.260+11:00",
   "localDate": "2026-12-20",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -239,6 +239,7 @@
         }
       ],
       "errors": [
+        "daily-publication-receipt-missing",
         "receipt-not-successful",
         "Upcoming Sydney Course Dates — Updated Daily: published-check-date-not-current",
         "Upcoming Sydney Course Dates — Updated Daily: published-date-section-expired",
@@ -307,23 +308,23 @@
     {
       "key": "shore",
       "label": "Shore Diving",
-      "state": "WARN",
-      "checkedAt": "2026-12-19T08:18:04.034+11:00",
-      "count": 27,
-      "publishedUniqueEventLinks": 27,
+      "state": "PASS",
+      "checkedAt": "2026-12-20T07:00:36.019+11:00",
+      "count": 26,
+      "publishedUniqueEventLinks": 26,
       "due": "07:00",
       "workflow": "sync-helpscout-shore.yml",
       "latestRun": {
-        "id": 50390208211,
+        "id": 50532949517,
         "event": "schedule",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/50390208211"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/50532949517"
       },
       "lastSuccessfulScheduledRun": {
-        "id": 50390208211,
-        "createdAt": "2026-12-18T21:17:06Z",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/50390208211"
+        "id": 50532949517,
+        "createdAt": "2026-12-19T19:59:19Z",
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/50532949517"
       },
       "articles": [
         {
@@ -332,20 +333,16 @@
           "name": "Upcoming Shore dive dates — schedule snapshot",
           "collectionId": "6abb22ad5c1e572f6ed8ba47",
           "checkDates": [
-            "2026-12-19"
+            "2026-12-20"
           ],
-          "eventLinks": 27,
-          "bodyHash": "c04b7004883fb3bcf2665f0c970e468c6853b19c84acfad518e909d786126c66",
+          "eventLinks": 26,
+          "bodyHash": "83eb43ce765764f2eebd40a5a73119b480d607c812e5a6ff40f96f1ef017d904",
           "errors": [],
-          "warnings": [
-            "awaiting-todays-refresh"
-          ]
+          "warnings": []
         }
       ],
       "errors": [],
-      "warnings": [
-        "Upcoming Shore dive dates — schedule snapshot: awaiting-todays-refresh"
-      ]
+      "warnings": []
     },
     {
       "key": "beginner",
