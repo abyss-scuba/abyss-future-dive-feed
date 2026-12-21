@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-22T09:01:12.036+11:00",
+  "checkedAt": "2026-12-22T09:13:54.092+11:00",
   "localDate": "2026-12-22",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -47,18 +47,18 @@
     {
       "key": "boat",
       "label": "Boat Diving",
-      "state": "PASS",
+      "state": "WARN",
       "checkedAt": "2026-12-22T09:00:34.369+11:00",
       "count": 46,
       "publishedUniqueEventLinks": 46,
       "due": "04:00",
       "workflow": "sync-helpscout-boat.yml",
       "latestRun": {
-        "id": 50909083781,
+        "id": 50911442198,
         "event": "schedule",
         "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/50909083781"
+        "conclusion": "failure",
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/50911442198"
       },
       "lastSuccessfulScheduledRun": {
         "id": 50909083781,
@@ -81,7 +81,9 @@
         }
       ],
       "errors": [],
-      "warnings": []
+      "warnings": [
+        "latest-workflow-failure"
+      ]
     },
     {
       "key": "courses",
