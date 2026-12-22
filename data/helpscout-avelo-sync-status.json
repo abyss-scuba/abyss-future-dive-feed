@@ -1,5 +1,5 @@
 {
-  "attemptedAt": "2026-12-22T13:11:30.176+11:00",
+  "attemptedAt": "2026-12-22T13:16:16.094+11:00",
   "status": "failed-last-good-preserved",
   "lastSuccessfulCheck": "2026-12-10T19:42:28.135+11:00",
   "validUntil": "2026-12-11T07:30:00.000+11:00",
@@ -23,7 +23,7 @@
   "agentVerification": "not verified",
   "watchdogCheckedAt": "2026-12-10T19:56:02.031+11:00",
   "watchdog": "current article verified",
-  "error": "Selected Avelo date not present on booking page",
+  "error": "Avelo collection identity/privacy mismatch",
   "stale": true,
   "fallbackError": "Avelo collection identity/privacy mismatch"
 }
