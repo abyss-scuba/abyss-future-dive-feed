@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-23T07:56:47.163+11:00",
+  "checkedAt": "2026-12-23T08:38:33.201+11:00",
   "localDate": "2026-12-23",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -344,23 +344,23 @@
     {
       "key": "beginner",
       "label": "Beginner Dive Calendar",
-      "state": "FAIL",
-      "checkedAt": "2026-12-21T23:10:53.291Z",
+      "state": "PASS",
+      "checkedAt": "2026-12-22T21:37:09.184Z",
       "count": 90,
       "publishedUniqueEventLinks": 90,
       "due": "07:30",
       "workflow": "sync-helpscout-beginner.yml",
       "latestRun": {
-        "id": 50926278396,
+        "id": 51176078561,
         "event": "schedule",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/50926278396"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/51176078561"
       },
       "lastSuccessfulScheduledRun": {
-        "id": 50926278396,
-        "createdAt": "2026-12-21T23:33:49Z",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/50926278396"
+        "id": 51176078561,
+        "createdAt": "2026-12-22T21:36:09Z",
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/51176078561"
       },
       "articles": [
         {
@@ -369,13 +369,11 @@
           "name": "Upcoming beginner dive dates — shore, boat and trips",
           "collectionId": "6abf61e6c3e570044c2891ed",
           "checkDates": [
-            "2026-12-22"
+            "2026-12-23"
           ],
           "eventLinks": 90,
-          "bodyHash": "0ad32171c4ca459b391fc30afb1aed0c0d99b184dc49d0b2dfde4d2860e32ea5",
-          "errors": [
-            "published-check-date-not-current"
-          ],
+          "bodyHash": "258874642aa5984abb3dcfb2eda5154af30c9eb498834aa045b4a62723c45eb3",
+          "errors": [],
           "warnings": []
         },
         {
@@ -384,13 +382,11 @@
           "name": "Your first guided dive after certification: what happens and who helps",
           "collectionId": "6abf61e6c3e570044c2891ed",
           "checkDates": [
-            "2026-12-22"
+            "2026-12-23"
           ],
           "eventLinks": 2,
-          "bodyHash": "c4c14a68b18cab576c3d357b56a3a5f312f4771f00eaafcc681c93065bd1a1c2",
-          "errors": [
-            "published-check-date-not-current"
-          ],
+          "bodyHash": "4d97a09ead333c75c7ae5652b3d73b73cdf8a25dbfd5b707dac80900fbb7daa8",
+          "errors": [],
           "warnings": []
         },
         {
@@ -399,13 +395,11 @@
           "name": "Scuba equipment hire and the total cost of your dive",
           "collectionId": "6ab98d4249f1bc2c6aefca54",
           "checkDates": [
-            "2026-12-22"
+            "2026-12-23"
           ],
           "eventLinks": 1,
-          "bodyHash": "7e0b777e89cead1a1caf0795046f15915d4adf1b162799ceba80b36e4f124630",
-          "errors": [
-            "published-check-date-not-current"
-          ],
+          "bodyHash": "20a60ea80fa68eaa5be9c4bc1a015e9765b9ccfbbc0400e15fd01e3174d461b2",
+          "errors": [],
           "warnings": []
         },
         {
@@ -414,13 +408,11 @@
           "name": "Nervous about your next dive? Support, pace and extra help",
           "collectionId": "6abf61e6c3e570044c2891ed",
           "checkDates": [
-            "2026-12-22"
+            "2026-12-23"
           ],
           "eventLinks": 1,
-          "bodyHash": "446e4420fd93b7d5e3ec86df395bd29c931712d24d4307a69266bbd0b480f83f",
-          "errors": [
-            "published-check-date-not-current"
-          ],
+          "bodyHash": "5497ec747743bf36c7e033e9dfa1949cfef13a7a8cafda5ef1b8b51555e6ac36",
+          "errors": [],
           "warnings": []
         },
         {
@@ -429,24 +421,15 @@
           "name": "Can I join a Sydney guided dive without bringing a buddy?",
           "collectionId": "6ab98d4249f1bc2c6aefca54",
           "checkDates": [
-            "2026-12-22"
+            "2026-12-23"
           ],
           "eventLinks": 1,
-          "bodyHash": "a8a873fb10009c9690f0ff2c3202d434f08d0a388fd388bcab00e298af30e6ca",
-          "errors": [
-            "published-check-date-not-current"
-          ],
+          "bodyHash": "63d6e4d93dacda6b4f7c49faeae8040ecd7fbac616bd8f276bf1a572fe3db9a9",
+          "errors": [],
           "warnings": []
         }
       ],
-      "errors": [
-        "daily-publication-receipt-missing",
-        "Upcoming beginner dive dates — shore, boat and trips: published-check-date-not-current",
-        "Your first guided dive after certification: what happens and who helps: published-check-date-not-current",
-        "Scuba equipment hire and the total cost of your dive: published-check-date-not-current",
-        "Nervous about your next dive? Support, pace and extra help: published-check-date-not-current",
-        "Can I join a Sydney guided dive without bringing a buddy?: published-check-date-not-current"
-      ],
+      "errors": [],
       "warnings": []
     },
     {
@@ -499,6 +482,6 @@
   "delivery": {
     "issue": 59,
     "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/issues/59",
-    "action": "daily-deduplicated"
+    "action": "updated"
   }
 }
