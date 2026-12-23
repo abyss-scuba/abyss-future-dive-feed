@@ -1,11 +1,11 @@
 {
-  "checkedOn": "2026-12-23",
-  "checkedAt": "2026-12-23T09:58:26.889+11:00",
+  "checkedOn": "2026-12-24",
+  "checkedAt": "2026-12-24T00:38:02.015+11:00",
   "calendar": {
     "matched": 48,
     "conflicts": 0,
-    "faresChecked": 28,
-    "diveCounts": 21,
+    "faresChecked": 27,
+    "diveCounts": 20,
     "source": "calendar.json + widgets"
   },
   "eventCount": 83,
