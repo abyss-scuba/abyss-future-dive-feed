@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-24T07:09:27.984+11:00",
+  "checkedAt": "2026-12-24T07:50:17.653+11:00",
   "localDate": "2026-12-24",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -93,11 +93,11 @@
       "due": "07:00",
       "workflow": "sync-helpscout-courses.yml",
       "latestRun": {
-        "id": 51179228753,
+        "id": 51434760238,
         "event": "schedule",
         "status": "completed",
         "conclusion": "failure",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/51179228753"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/51434760238"
       },
       "lastSuccessfulScheduledRun": null,
       "articles": [
@@ -344,7 +344,7 @@
     {
       "key": "beginner",
       "label": "Beginner Dive Calendar",
-      "state": "WARN",
+      "state": "FAIL",
       "checkedAt": "2026-12-22T21:37:09.184Z",
       "count": 90,
       "publishedUniqueEventLinks": 90,
@@ -373,10 +373,10 @@
           ],
           "eventLinks": 90,
           "bodyHash": "258874642aa5984abb3dcfb2eda5154af30c9eb498834aa045b4a62723c45eb3",
-          "errors": [],
-          "warnings": [
-            "awaiting-todays-refresh"
-          ]
+          "errors": [
+            "published-check-date-not-current"
+          ],
+          "warnings": []
         },
         {
           "id": "6abf733d3be702ed269e3fa6",
@@ -388,10 +388,10 @@
           ],
           "eventLinks": 2,
           "bodyHash": "4d97a09ead333c75c7ae5652b3d73b73cdf8a25dbfd5b707dac80900fbb7daa8",
-          "errors": [],
-          "warnings": [
-            "awaiting-todays-refresh"
-          ]
+          "errors": [
+            "published-check-date-not-current"
+          ],
+          "warnings": []
         },
         {
           "id": "6abf76557cdaed3f1efa5fa0",
@@ -403,10 +403,10 @@
           ],
           "eventLinks": 1,
           "bodyHash": "20a60ea80fa68eaa5be9c4bc1a015e9765b9ccfbbc0400e15fd01e3174d461b2",
-          "errors": [],
-          "warnings": [
-            "awaiting-todays-refresh"
-          ]
+          "errors": [
+            "published-check-date-not-current"
+          ],
+          "warnings": []
         },
         {
           "id": "6abf7841c3e570044c28921f",
@@ -418,10 +418,10 @@
           ],
           "eventLinks": 1,
           "bodyHash": "5497ec747743bf36c7e033e9dfa1949cfef13a7a8cafda5ef1b8b51555e6ac36",
-          "errors": [],
-          "warnings": [
-            "awaiting-todays-refresh"
-          ]
+          "errors": [
+            "published-check-date-not-current"
+          ],
+          "warnings": []
         },
         {
           "id": "6ab992784b37f75b5ff65c3e",
@@ -433,20 +433,21 @@
           ],
           "eventLinks": 1,
           "bodyHash": "63d6e4d93dacda6b4f7c49faeae8040ecd7fbac616bd8f276bf1a572fe3db9a9",
-          "errors": [],
-          "warnings": [
-            "awaiting-todays-refresh"
-          ]
+          "errors": [
+            "published-check-date-not-current"
+          ],
+          "warnings": []
         }
       ],
-      "errors": [],
-      "warnings": [
-        "Upcoming beginner dive dates — shore, boat and trips: awaiting-todays-refresh",
-        "Your first guided dive after certification: what happens and who helps: awaiting-todays-refresh",
-        "Scuba equipment hire and the total cost of your dive: awaiting-todays-refresh",
-        "Nervous about your next dive? Support, pace and extra help: awaiting-todays-refresh",
-        "Can I join a Sydney guided dive without bringing a buddy?: awaiting-todays-refresh"
-      ]
+      "errors": [
+        "daily-publication-receipt-missing",
+        "Upcoming beginner dive dates — shore, boat and trips: published-check-date-not-current",
+        "Your first guided dive after certification: what happens and who helps: published-check-date-not-current",
+        "Scuba equipment hire and the total cost of your dive: published-check-date-not-current",
+        "Nervous about your next dive? Support, pace and extra help: published-check-date-not-current",
+        "Can I join a Sydney guided dive without bringing a buddy?: published-check-date-not-current"
+      ],
+      "warnings": []
     },
     {
       "key": "avelo",
