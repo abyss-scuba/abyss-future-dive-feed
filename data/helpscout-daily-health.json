@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-26T06:42:34.903+11:00",
+  "checkedAt": "2026-12-26T07:04:34.396+11:00",
   "localDate": "2026-12-26",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -48,22 +48,22 @@
       "key": "boat",
       "label": "Boat Diving",
       "state": "PASS",
-      "checkedAt": "2026-12-26T06:42:00.571+11:00",
+      "checkedAt": "2026-12-26T07:03:37.174+11:00",
       "count": 46,
       "publishedUniqueEventLinks": 46,
       "due": "04:00",
       "workflow": "sync-helpscout-boat.yml",
       "latestRun": {
-        "id": 51837993637,
+        "id": 51840518922,
         "event": "schedule",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/51837993637"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/51840518922"
       },
       "lastSuccessfulScheduledRun": {
-        "id": 51837993637,
-        "createdAt": "2026-12-25T19:40:55Z",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/51837993637"
+        "id": 51840518922,
+        "createdAt": "2026-12-25T20:02:38Z",
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/51840518922"
       },
       "articles": [
         {
@@ -231,6 +231,7 @@
         }
       ],
       "errors": [
+        "daily-publication-receipt-missing",
         "receipt-not-successful",
         "Upcoming Sydney Course Dates — Updated Daily: published-check-date-not-current",
         "Upcoming Sydney Course Dates — Updated Daily: published-date-section-expired",
@@ -299,7 +300,7 @@
     {
       "key": "shore",
       "label": "Shore Diving",
-      "state": "WARN",
+      "state": "FAIL",
       "checkedAt": "2026-12-25T09:10:33.061+11:00",
       "count": 25,
       "publishedUniqueEventLinks": 25,
@@ -328,16 +329,17 @@
           ],
           "eventLinks": 25,
           "bodyHash": "0ca07d5aeb96831051ae137acdece88a4e3644b1fa1f2fac4cf2e66fa4308ccf",
-          "errors": [],
-          "warnings": [
-            "awaiting-todays-refresh"
-          ]
+          "errors": [
+            "published-check-date-not-current"
+          ],
+          "warnings": []
         }
       ],
-      "errors": [],
-      "warnings": [
-        "Upcoming Shore dive dates — schedule snapshot: awaiting-todays-refresh"
-      ]
+      "errors": [
+        "daily-publication-receipt-missing",
+        "Upcoming Shore dive dates — schedule snapshot: published-check-date-not-current"
+      ],
+      "warnings": []
     },
     {
       "key": "beginner",
