@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-25T10:53:35.766+11:00",
+  "checkedAt": "2026-12-25T11:05:59.089+11:00",
   "localDate": "2026-12-25",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -257,7 +257,7 @@
     {
       "key": "travel",
       "label": "Dive Travel",
-      "state": "WARN",
+      "state": "FAIL",
       "checkedAt": "2026-12-24T12:48:26.662+11:00",
       "count": 14,
       "publishedUniqueEventLinks": 14,
@@ -286,16 +286,17 @@
           ],
           "eventLinks": 14,
           "bodyHash": "d8b62cde828ab12d7b5a70c018b368765070096920fa432e25e0b99dd9cb1b53",
-          "errors": [],
-          "warnings": [
-            "awaiting-todays-refresh"
-          ]
+          "errors": [
+            "published-check-date-not-current"
+          ],
+          "warnings": []
         }
       ],
-      "errors": [],
-      "warnings": [
-        "Upcoming Abyss dive trips — dates and availability snapshot: awaiting-todays-refresh"
-      ]
+      "errors": [
+        "daily-publication-receipt-missing",
+        "Upcoming Abyss dive trips — dates and availability snapshot: published-check-date-not-current"
+      ],
+      "warnings": []
     },
     {
       "key": "shore",
@@ -437,11 +438,11 @@
       "due": "10:30",
       "workflow": "sync-helpscout-avelo.yml",
       "latestRun": {
-        "id": 51689448999,
+        "id": 51690977550,
         "event": "schedule",
         "status": "completed",
         "conclusion": "failure",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/51689448999"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/51690977550"
       },
       "lastSuccessfulScheduledRun": null,
       "articles": [
