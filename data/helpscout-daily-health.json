@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-26T10:53:14.460+11:00",
+  "checkedAt": "2026-12-26T11:06:40.140+11:00",
   "localDate": "2026-12-26",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -257,7 +257,7 @@
     {
       "key": "travel",
       "label": "Dive Travel",
-      "state": "WARN",
+      "state": "FAIL",
       "checkedAt": "2026-12-25T12:42:57.429+11:00",
       "count": 14,
       "publishedUniqueEventLinks": 14,
@@ -286,16 +286,17 @@
           ],
           "eventLinks": 14,
           "bodyHash": "4540190d04cfc688b52536f76416187d1a4dbfe7b4fc9da9065be1cbfd545842",
-          "errors": [],
-          "warnings": [
-            "awaiting-todays-refresh"
-          ]
+          "errors": [
+            "published-check-date-not-current"
+          ],
+          "warnings": []
         }
       ],
-      "errors": [],
-      "warnings": [
-        "Upcoming Abyss dive trips — dates and availability snapshot: awaiting-todays-refresh"
-      ]
+      "errors": [
+        "daily-publication-receipt-missing",
+        "Upcoming Abyss dive trips — dates and availability snapshot: published-check-date-not-current"
+      ],
+      "warnings": []
     },
     {
       "key": "shore",
@@ -437,11 +438,11 @@
       "due": "10:30",
       "workflow": "sync-helpscout-avelo.yml",
       "latestRun": {
-        "id": 51866902115,
+        "id": 51868351328,
         "event": "schedule",
         "status": "completed",
         "conclusion": "failure",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/51866902115"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/51868351328"
       },
       "lastSuccessfulScheduledRun": null,
       "articles": [
@@ -478,6 +479,6 @@
   "delivery": {
     "issue": 59,
     "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/issues/59",
-    "action": "daily-deduplicated"
+    "action": "updated"
   }
 }
