@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-27T07:17:21.176+11:00",
+  "checkedAt": "2026-12-27T07:46:43.876+11:00",
   "localDate": "2026-12-27",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -97,11 +97,11 @@
       "due": "07:00",
       "workflow": "sync-helpscout-courses.yml",
       "latestRun": {
-        "id": 51997448103,
+        "id": 52006275548,
         "event": "schedule",
         "status": "completed",
         "conclusion": "failure",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/51997448103"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/52006275548"
       },
       "lastSuccessfulScheduledRun": null,
       "articles": [
@@ -311,11 +311,11 @@
       "due": "07:00",
       "workflow": "sync-helpscout-shore.yml",
       "latestRun": {
-        "id": 51855215261,
+        "id": 52004869119,
         "event": "schedule",
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/51855215261"
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/52004869119"
       },
       "lastSuccessfulScheduledRun": {
         "id": 51855215261,
@@ -343,7 +343,9 @@
         "daily-publication-receipt-missing",
         "Upcoming Shore dive dates — schedule snapshot: published-check-date-not-current"
       ],
-      "warnings": []
+      "warnings": [
+        "workflow-in_progress"
+      ]
     },
     {
       "key": "beginner",
