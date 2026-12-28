@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-28T11:37:19.780+11:00",
+  "checkedAt": "2026-12-28T12:37:41.193+11:00",
   "localDate": "2026-12-28",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -258,22 +258,22 @@
       "key": "travel",
       "label": "Dive Travel",
       "state": "PASS",
-      "checkedAt": "2026-12-28T11:36:35.922+11:00",
+      "checkedAt": "2026-12-28T12:36:36.226+11:00",
       "count": 13,
       "publishedUniqueEventLinks": 13,
       "due": "11:00",
       "workflow": "sync-helpscout-travel.yml",
       "latestRun": {
-        "id": 52196028019,
+        "id": 52203340725,
         "event": "schedule",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/52196028019"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/52203340725"
       },
       "lastSuccessfulScheduledRun": {
-        "id": 52196028019,
-        "createdAt": "2026-12-28T00:35:46Z",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/52196028019"
+        "id": 52203340725,
+        "createdAt": "2026-12-28T01:35:47Z",
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/52203340725"
       },
       "articles": [
         {
@@ -285,7 +285,7 @@
             "2026-12-28"
           ],
           "eventLinks": 13,
-          "bodyHash": "83d85fb2d88efafe1f75adf40dcadb7bec41bfb6f1e9846d55a78109506f0bda",
+          "bodyHash": "5dbc6ffb3f5264115d45722d514f6154bf169103a5bc3f002708260c9cd564fc",
           "errors": [],
           "warnings": []
         }
@@ -474,6 +474,6 @@
   "delivery": {
     "issue": 59,
     "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/issues/59",
-    "action": "updated"
+    "action": "daily-deduplicated"
   }
 }
