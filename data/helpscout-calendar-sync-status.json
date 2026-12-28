@@ -1,15 +1,15 @@
 {
-  "checkedOn": "2026-12-28",
-  "checkedAt": "2026-12-28T09:07:04.789+11:00",
+  "checkedOn": "2026-12-29",
+  "checkedAt": "2026-12-29T03:25:21.622+11:00",
   "calendar": {
-    "matched": 46,
+    "matched": 48,
     "conflicts": 0,
     "faresChecked": 22,
-    "diveCounts": 16,
+    "diveCounts": 17,
     "source": "calendar.json + widgets"
   },
-  "eventCount": 84,
-  "firstDate": "2026-12-28",
+  "eventCount": 81,
+  "firstDate": "2026-12-29",
   "lastDate": "2027-02-21",
   "result": "verified"
 }
