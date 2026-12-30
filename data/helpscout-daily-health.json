@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-31T09:56:16.579+11:00",
+  "checkedAt": "2026-12-31T10:32:19.901+11:00",
   "localDate": "2026-12-31",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -9,22 +9,22 @@
       "key": "calendar",
       "label": "Sydney Dive Calendar",
       "state": "PASS",
-      "checkedAt": "2026-12-31T01:09:02.029+11:00",
+      "checkedAt": "2026-12-31T10:31:10.935+11:00",
       "count": 79,
       "publishedUniqueEventLinks": 79,
       "due": "08:00",
       "workflow": "sync-helpscout-calendar.yml",
       "latestRun": {
-        "id": 52766472636,
+        "id": 52862330105,
         "event": "schedule",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/52766472636"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/52862330105"
       },
       "lastSuccessfulScheduledRun": {
-        "id": 52766472636,
-        "createdAt": "2026-12-30T14:07:44Z",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/52766472636"
+        "id": 52862330105,
+        "createdAt": "2026-12-30T23:29:55Z",
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/52862330105"
       },
       "articles": [
         {
@@ -36,7 +36,7 @@
             "2026-12-31"
           ],
           "eventLinks": 79,
-          "bodyHash": "52e5ca17813109c347fd8b43b502d88ce7a84d8425e81ed1024da7b108c01fde",
+          "bodyHash": "64abdc5448cb94d1e01c11e4702d7d96755367c1d60970083cd189899f29d9b1",
           "errors": [],
           "warnings": []
         }
@@ -463,6 +463,7 @@
         }
       ],
       "errors": [
+        "daily-publication-receipt-missing",
         "Upcoming Avelo Course Dates — Updated Daily: published-check-date-not-current",
         "Upcoming Avelo Course Dates — Updated Daily: published-date-section-expired"
       ],
@@ -477,6 +478,6 @@
   "delivery": {
     "issue": 59,
     "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/issues/59",
-    "action": "daily-deduplicated"
+    "action": "updated"
   }
 }
