@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "https://www.abyss.com.au/beginner-diver-widget",
-  "checkedAt": "2026-12-29T22:18:31.436Z",
-  "expiresAt": "2026-12-31T10:18:31.436Z",
+  "checkedAt": "2026-12-30T22:16:43.075Z",
+  "expiresAt": "2027-01-01T10:16:43.075Z",
   "timezone": "Australia/Sydney",
   "counts": {
     "shore": 27,
@@ -10,14 +10,10 @@
     "trip": 13
   },
   "sourceCounts": {
-    "widget3856": 74,
+    "widget3856": 73,
     "widget3857": 13
   },
   "excluded": [
-    {
-      "id": "100046812",
-      "reason": "already started"
-    },
     {
       "id": "100479688",
       "reason": "freediving"
@@ -71,7 +67,7 @@
         "The source category is not permission for uncertified participation. Check the actual product prerequisites."
       ],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:19.336Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:14.953Z"
     },
     {
       "id": "100095182",
@@ -94,7 +90,7 @@
       "listedDepth": "30m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:19.303Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:14.935Z"
     },
     {
       "id": "100091952",
@@ -117,7 +113,7 @@
       "listedDepth": "10m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:19.378Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:14.958Z"
     },
     {
       "id": "100095183",
@@ -140,7 +136,7 @@
       "listedDepth": "18–24m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:19.279Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:14.942Z"
     },
     {
       "id": "100095190",
@@ -158,12 +154,12 @@
         "currency": "AUD",
         "basis": "listed booking price; confirm package basis and extras"
       },
-      "availability": "check_availability",
-      "availabilityLabel": "Check availability",
+      "availability": "fully_booked",
+      "availabilityLabel": "Fully booked",
       "listedDepth": "15–24m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:19.959Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:15.677Z"
     },
     {
       "id": "100091953",
@@ -186,7 +182,7 @@
       "listedDepth": "10m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:19.971Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:15.727Z"
     },
     {
       "id": "100095191",
@@ -209,7 +205,7 @@
       "listedDepth": "25m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:20.008Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:15.842Z"
     },
     {
       "id": "100548601",
@@ -234,7 +230,7 @@
         "Technical departure, not an ordinary new-diver option; appropriate technical qualification and team approval required."
       ],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:20.049Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:15.851Z"
     },
     {
       "id": "100426626",
@@ -257,7 +253,7 @@
       "listedDepth": "15–24m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:20.654Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:16.414Z"
     },
     {
       "id": "100490595",
@@ -282,7 +278,7 @@
         "Technical departure, not an ordinary new-diver option; appropriate technical qualification and team approval required."
       ],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:20.571Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:16.418Z"
     },
     {
       "id": "100490596",
@@ -305,7 +301,7 @@
       "listedDepth": null,
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:20.788Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:16.591Z"
     },
     {
       "id": "100095192",
@@ -328,7 +324,7 @@
       "listedDepth": "12–24m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:20.704Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:16.662Z"
     },
     {
       "id": "100095177",
@@ -351,7 +347,7 @@
       "listedDepth": "14m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:21.166Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:17.259Z"
     },
     {
       "id": "100095196",
@@ -374,7 +370,7 @@
       "listedDepth": "15–24m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:21.291Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:17.101Z"
     },
     {
       "id": "100095201",
@@ -397,7 +393,7 @@
       "listedDepth": "18–25m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:21.287Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:17.392Z"
     },
     {
       "id": "100095179",
@@ -422,7 +418,7 @@
       "sourceWidget": "widget3856",
       "sourceBookingUrl": "https://www.abyss.com.au/charters/guided-shore-dives?q=cGFydF9udW1iZXI9U2hpcHJvY2sgJiBPYWsgUGFyayBEaXZlIDEwLzAxLzI3JmRhdGU9Jm9wZW5fY2FydF9pZD0xMDAwOTUxNzk=",
       "bookingLinkRepair": "URL-encoded an unescaped ampersand in the source part_number",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:22.380Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:18.101Z"
     },
     {
       "id": "100095203",
@@ -445,7 +441,7 @@
       "listedDepth": "25–35m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:21.791Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:17.751Z"
     },
     {
       "id": "66693186",
@@ -468,7 +464,7 @@
       "listedDepth": null,
       "notes": [],
       "sourceWidget": "widget3857",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:21.801Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:17.799Z"
     },
     {
       "id": "100095173",
@@ -491,7 +487,7 @@
       "listedDepth": "18-22m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:21.898Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:18.396Z"
     },
     {
       "id": "100095204",
@@ -514,7 +510,7 @@
       "listedDepth": null,
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:22.432Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:18.444Z"
     },
     {
       "id": "100095174",
@@ -537,7 +533,7 @@
       "listedDepth": "18-22m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:22.427Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:18.491Z"
     },
     {
       "id": "100095205",
@@ -560,7 +556,7 @@
       "listedDepth": "18m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:22.477Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:18.819Z"
     },
     {
       "id": "100095197",
@@ -583,7 +579,7 @@
       "listedDepth": "15–24m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:22.968Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:19.203Z"
     },
     {
       "id": "100095171",
@@ -606,7 +602,7 @@
       "listedDepth": "10m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:23.063Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:19.262Z"
     },
     {
       "id": "100095194",
@@ -629,7 +625,7 @@
       "listedDepth": "12–24m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:23.073Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:19.298Z"
     },
     {
       "id": "100457607",
@@ -652,7 +648,7 @@
       "listedDepth": null,
       "notes": [],
       "sourceWidget": "widget3857",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:23.022Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:20.215Z"
     },
     {
       "id": "100490613",
@@ -677,7 +673,7 @@
         "Technical departure, not an ordinary new-diver option; appropriate technical qualification and team approval required."
       ],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:23.526Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:20.221Z"
     },
     {
       "id": "100490616",
@@ -700,7 +696,7 @@
       "listedDepth": "15–24m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:23.638Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:20.056Z"
     },
     {
       "id": "100095195",
@@ -723,7 +719,7 @@
       "listedDepth": "12–24m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:23.678Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:20.090Z"
     },
     {
       "id": "100095178",
@@ -746,7 +742,7 @@
       "listedDepth": "14m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:23.684Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:20.689Z"
     },
     {
       "id": "100095198",
@@ -769,7 +765,7 @@
       "listedDepth": "15–24m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:24.167Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:20.997Z"
     },
     {
       "id": "100095207",
@@ -794,7 +790,7 @@
         "Technical departure, not an ordinary new-diver option; appropriate technical qualification and team approval required."
       ],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:24.255Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:21.225Z"
     },
     {
       "id": "100095180",
@@ -819,7 +815,7 @@
       "sourceWidget": "widget3856",
       "sourceBookingUrl": "https://www.abyss.com.au/charters/guided-shore-dives?q=cGFydF9udW1iZXI9U2hpcHJvY2sgJiBPYWsgUGFyayBEaXZlIDI0LzAxLzI3JmRhdGU9Jm9wZW5fY2FydF9pZD0xMDAwOTUxODA=",
       "bookingLinkRepair": "URL-encoded an unescaped ampersand in the source part_number",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:24.930Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:21.718Z"
     },
     {
       "id": "100095189",
@@ -842,7 +838,7 @@
       "listedDepth": "18–24m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:24.281Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:21.389Z"
     },
     {
       "id": "100095175",
@@ -865,7 +861,7 @@
       "listedDepth": "18-22m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:24.847Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:21.672Z"
     },
     {
       "id": "100095199",
@@ -888,7 +884,7 @@
       "listedDepth": "15–24m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:24.921Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:21.934Z"
     },
     {
       "id": "100095176",
@@ -911,7 +907,7 @@
       "listedDepth": "18-22m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:24.925Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:22.051Z"
     },
     {
       "id": "100095202",
@@ -934,7 +930,7 @@
       "listedDepth": "30m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:25.400Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:22.334Z"
     },
     {
       "id": "100095200",
@@ -957,7 +953,7 @@
       "listedDepth": "15–24m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:25.573Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:22.388Z"
     },
     {
       "id": "100095172",
@@ -980,7 +976,7 @@
       "listedDepth": "10m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:25.554Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:22.574Z"
     },
     {
       "id": "100138490",
@@ -1003,7 +999,7 @@
       "listedDepth": "10m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:25.583Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:22.749Z"
     },
     {
       "id": "100106161",
@@ -1026,7 +1022,7 @@
       "listedDepth": null,
       "notes": [],
       "sourceWidget": "widget3857",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:25.795Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:22.740Z"
     },
     {
       "id": "100138520",
@@ -1049,7 +1045,7 @@
       "listedDepth": "12–24m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:26.166Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:23.074Z"
     },
     {
       "id": "100138495",
@@ -1072,7 +1068,7 @@
       "listedDepth": "10m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:26.254Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:23.181Z"
     },
     {
       "id": "100138523",
@@ -1095,7 +1091,7 @@
       "listedDepth": "15–24m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:26.246Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:23.431Z"
     },
     {
       "id": "100138524",
@@ -1120,7 +1116,7 @@
         "Technical departure, not an ordinary new-diver option; appropriate technical qualification and team approval required."
       ],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:26.402Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:23.416Z"
     },
     {
       "id": "100138512",
@@ -1145,7 +1141,7 @@
       "sourceWidget": "widget3856",
       "sourceBookingUrl": "https://www.abyss.com.au/charters/guided-shore-dives?q=cGFydF9udW1iZXI9U2hpcHJvY2sgJiBPYWsgUGFyayBEaXZlIDA3LzAyLzIwMjcmZGF0ZT0mb3Blbl9jYXJ0X2lkPTEwMDEzODUxMg==",
       "bookingLinkRepair": "URL-encoded an unescaped ampersand in the source part_number",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:27.454Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:24.389Z"
     },
     {
       "id": "100138546",
@@ -1168,7 +1164,7 @@
       "listedDepth": "25m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:26.900Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:23.993Z"
     },
     {
       "id": "100435603",
@@ -1191,7 +1187,7 @@
       "listedDepth": "30–35m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:26.886Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:24.037Z"
     },
     {
       "id": "100138525",
@@ -1214,7 +1210,7 @@
       "listedDepth": null,
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:26.984Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:24.057Z"
     },
     {
       "id": "100138529",
@@ -1237,7 +1233,7 @@
       "listedDepth": "15m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:27.509Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:24.654Z"
     },
     {
       "id": "100389483",
@@ -1260,7 +1256,7 @@
       "listedDepth": "18–25m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:27.550Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:24.709Z"
     },
     {
       "id": "100389485",
@@ -1283,7 +1279,7 @@
       "listedDepth": "15–24m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:27.660Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:24.727Z"
     },
     {
       "id": "100138530",
@@ -1306,7 +1302,7 @@
       "listedDepth": "18-22m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:28.083Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:25.027Z"
     },
     {
       "id": "100389487",
@@ -1329,7 +1325,7 @@
       "listedDepth": "18–24m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:28.136Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:25.257Z"
     },
     {
       "id": "66831998",
@@ -1350,7 +1346,7 @@
         "The source price needs confirmation; do not describe this departure as free."
       ],
       "sourceWidget": "widget3857",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:27.999Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:25.158Z"
     },
     {
       "id": "100138532",
@@ -1373,7 +1369,7 @@
       "listedDepth": "10m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:28.275Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:25.536Z"
     },
     {
       "id": "100389488",
@@ -1398,7 +1394,7 @@
         "Technical departure, not an ordinary new-diver option; appropriate technical qualification and team approval required."
       ],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:28.587Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:25.776Z"
     },
     {
       "id": "100138534",
@@ -1421,7 +1417,7 @@
       "listedDepth": "10m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:28.771Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:25.783Z"
     },
     {
       "id": "100389489",
@@ -1444,7 +1440,7 @@
       "listedDepth": "12–24m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:28.765Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:25.955Z"
     },
     {
       "id": "100389491",
@@ -1467,7 +1463,7 @@
       "listedDepth": "25–35m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:28.863Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:26.255Z"
     },
     {
       "id": "100138539",
@@ -1490,7 +1486,7 @@
       "listedDepth": "18-22m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:29.568Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:26.547Z"
     },
     {
       "id": "100389492",
@@ -1513,7 +1509,7 @@
       "listedDepth": "12–24m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:29.448Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:26.478Z"
     },
     {
       "id": "100389493",
@@ -1536,7 +1532,7 @@
       "listedDepth": "15–24m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:29.357Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:26.630Z"
     },
     {
       "id": "100138544",
@@ -1559,7 +1555,7 @@
       "listedDepth": "15m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:29.510Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:26.962Z"
     },
     {
       "id": "100389494",
@@ -1582,7 +1578,7 @@
       "listedDepth": "18–25m",
       "notes": [],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:29.914Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:27.366Z"
     },
     {
       "id": "66693187",
@@ -1605,7 +1601,7 @@
       "listedDepth": null,
       "notes": [],
       "sourceWidget": "widget3857",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:29.858Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:27.169Z"
     },
     {
       "id": "100130979",
@@ -1628,7 +1624,7 @@
       "listedDepth": null,
       "notes": [],
       "sourceWidget": "widget3857",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:29.972Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:27.141Z"
     },
     {
       "id": "66724107",
@@ -1653,7 +1649,7 @@
         "The source category is not permission for uncertified participation. Check the actual product prerequisites."
       ],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:30.253Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:27.617Z"
     },
     {
       "id": "100063484",
@@ -1676,7 +1672,7 @@
       "listedDepth": null,
       "notes": [],
       "sourceWidget": "widget3857",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:30.364Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:27.804Z"
     },
     {
       "id": "46898806",
@@ -1699,7 +1695,7 @@
       "listedDepth": null,
       "notes": [],
       "sourceWidget": "widget3857",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:30.540Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:27.622Z"
     },
     {
       "id": "66724108",
@@ -1724,7 +1720,7 @@
         "The source category is not permission for uncertified participation. Check the actual product prerequisites."
       ],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:30.609Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:27.986Z"
     },
     {
       "id": "66547847",
@@ -1745,7 +1741,7 @@
         "The source price needs confirmation; do not describe this departure as free."
       ],
       "sourceWidget": "widget3857",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:30.925Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:28.051Z"
     },
     {
       "id": "100454715",
@@ -1768,7 +1764,7 @@
       "listedDepth": null,
       "notes": [],
       "sourceWidget": "widget3857",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:30.920Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:28.081Z"
     },
     {
       "id": "66724110",
@@ -1793,7 +1789,7 @@
         "The source category is not permission for uncertified participation. Check the actual product prerequisites."
       ],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:31.138Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:28.446Z"
     },
     {
       "id": "45572438",
@@ -1816,7 +1812,7 @@
       "listedDepth": null,
       "notes": [],
       "sourceWidget": "widget3857",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:31.132Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:28.437Z"
     },
     {
       "id": "66724111",
@@ -1841,7 +1837,7 @@
         "The source category is not permission for uncertified participation. Check the actual product prerequisites."
       ],
       "sourceWidget": "widget3856",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:31.546Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:28.653Z"
     },
     {
       "id": "66183347",
@@ -1864,7 +1860,7 @@
       "listedDepth": null,
       "notes": [],
       "sourceWidget": "widget3857",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:31.390Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:28.526Z"
     },
     {
       "id": "100158789",
@@ -1887,7 +1883,7 @@
       "listedDepth": null,
       "notes": [],
       "sourceWidget": "widget3857",
-      "bookingLinkCheckedAt": "2026-12-29T22:19:31.503Z"
+      "bookingLinkCheckedAt": "2026-12-30T22:17:28.956Z"
     }
   ],
   "coverage": {
