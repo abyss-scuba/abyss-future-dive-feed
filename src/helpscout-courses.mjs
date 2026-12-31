@@ -2,6 +2,7 @@ import {load} from 'cheerio';
 import {DateTime} from 'luxon';
 import {createHash} from 'node:crypto';
 import {makeDocsClient} from './helpscout-boat-bootstrap.mjs';
+const SYDNEY_SITE='5d0ed4d02c7d3a6ebd2268ed',JUNIOR='padi-junior-open-water-sydney';
 export const SOURCE_URL='https://www.abyss.com.au/course-beacon',ZONE='Australia/Sydney',COLLECTION='6ab8b33984f08c58bb03f7e6',TITLE='Upcoming Sydney Course Dates — Updated Daily',SLUG='upcoming-sydney-course-dates-updated-daily';
 export const check=(ok,msg)=>{if(!ok)throw new Error(msg)};
 export const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -31,6 +32,7 @@ export function buildCourseSnapshot(raw,mapping,{now=DateTime.now(),previous=nul
  const prev=previous?.sessions?.find(s=>s.id===id);check(!prev||price/prev.price<=2&&price/prev.price>=.5,`Course price changed by more than 2x: ${r.name}`);
  const firstSessionRaw=r.sessionDetails.find(x=>x.startsWith('Start date:'));let firstSessionDate=null,firstSessionTime=null,warnings=[];
  if(firstSessionRaw){const m=firstSessionRaw.match(/^Start date: (\d{2} [A-Za-z]{3} \d{4}) (\d{1,2}):(\d{2}) (AM|PM)$/);check(m,`Malformed source session: ${firstSessionRaw}`);firstSessionDate=parseDate(m[1]);let h=Number(m[2]),mi=Number(m[3]);check(h<=23&&mi<60&&!(h>12&&m[4]==='AM'),'Malformed session time');if(h<12&&m[4]==='PM')h+=12;if(h===12&&m[4]==='AM')h=0;firstSessionTime=`${String(h).padStart(2,'0')}:${String(mi).padStart(2,'0')}`;if(firstSessionDate>endDate)warnings.push('The source first-session date falls after the listed course end date. Ask Abyss to confirm before booking.');if(firstSessionDate<startDate)warnings.push('The source lists an earlier session/preparation date; confirm the full timetable before booking.');}
+ if(match.key===JUNIOR&&/\bno date\b/i.test(r.description))warnings.push('Junior listing marked No Date. Ask Abyss to confirm the schedule. Do not offer this as an available date.');
  return {id,courseKey:match.key,articleSlug:match.articleSlug,course:match.title,listingName:r.name,variant:r.description,language:/\bChinese\b/i.test(r.description)?'Chinese':'Not specified by source',startDate,endDate,firstSessionDate,firstSessionTime,sessionDetails:r.sessionDetails,price,currency:'AUD',available,capacity,bookingStatus:available===0?'sold out at check':warnings.length?'date confirmation required':'listed with places at check',bookingUrl:r.bookingUrl,warnings};
  }).filter(r=>r.startDate>=checked.toISODate()).sort((a,b)=>a.startDate.localeCompare(b.startDate)||a.course.localeCompare(b.course)||a.id.localeCompare(b.id));
  check(sessions.length>0,'No future courses extracted');if(previous?.sessions){const remaining=previous.sessions.filter(s=>s.startDate>=checked.toISODate());check(sessions.length>=remaining.length*.75,'Course count fell by more than 25%; review before publishing');}
@@ -38,7 +40,7 @@ export function buildCourseSnapshot(raw,mapping,{now=DateTime.now(),previous=nul
 }
 export async function validateBookingLinks(snapshot,fetchImpl=fetch){
  const pending=[...snapshot.sessions],failures=[];
- await Promise.all(Array.from({length:4},async()=>{while(pending.length){const s=pending.shift();try{const r=await fetchImpl(s.bookingUrl,{signal:AbortSignal.timeout(45000),redirect:'follow'});check(r.ok,`HTTP ${r.status}`);const u=new URL(r.url),body=await r.text();check(u.origin==='https://www.abyss.com.au'&&u.pathname.startsWith('/courses/'),'Unexpected redirect');check(!/access denied|forbidden access|verify you are human/i.test(body),'Blocked course link');check(body.includes(s.id),'Selected booking ID absent from course page');check(body.includes('Add to Cart')||body.includes('Contact us')||body.includes('contact_us'),'Booking controls missing');s.linkCheckedAt=snapshot.checkedAt;}catch(e){failures.push(`${s.id}: ${e.message}`)}}}));check(!failures.length,`Broken or unverified booking links: ${failures.join('; ')}`);
+ await Promise.all(Array.from({length:4},async()=>{while(pending.length){const s=pending.shift();try{const r=await fetchImpl(s.bookingUrl,{signal:AbortSignal.timeout(45000),redirect:'follow'});check(r.ok,`HTTP ${r.status}`);const u=new URL(r.url),body=await r.text();check(u.origin==='https://www.abyss.com.au'&&u.pathname.startsWith('/courses/'),'Unexpected redirect');check(!/access denied|forbidden access|verify you are human/i.test(body),'Blocked course link');check(body.includes(s.id),'Selected booking ID absent from course page');check(body.includes('Add to Cart')||body.includes('Book Now')||body.includes('Contact us')||body.includes('contact_us'),'Booking controls missing');s.linkCheckedAt=snapshot.checkedAt;}catch(e){failures.push(`${s.id}: ${e.message}`)}}}));check(!failures.length,`Broken or unverified booking links: ${failures.join('; ')}`);
 }
 // Goal terms help the Agent retrieve dates when a diver describes an outcome rather than a course name.
 const COURSE_GOALS={
@@ -61,7 +63,7 @@ export function renderCourseSnapshot(s){
  return html;
 }
 export async function listArticles(request){const all=[];for(let page=1;page<=50;page++){const x=(await request('GET',`/collections/${COLLECTION}/articles?pageSize=100&status=all&page=${page}`)).articles;check(Array.isArray(x?.items)&&x.page===page&&Number.isInteger(x.pages),'Invalid Docs pagination');all.push(...x.items);if(page>=x.pages)return all;}throw Error('Docs pagination overflow')}
-export async function validateCollection(request){const c=(await request('GET',`/collections/${COLLECTION}`)).collection;check(c?.id===COLLECTION&&c.name==='Sydney Dive Courses'&&['private','public'].includes(c.visibility),'Course collection identity mismatch');const site=(await request('GET',`/sites/${c.siteId}`)).site;check(c.siteId==='6ab8b2dd4b37f75b5ff65b9c'&&site?.id===c.siteId,'Course Docs site mismatch');return c}
+export async function validateCollection(request){const c=(await request('GET',`/collections/${COLLECTION}`)).collection;check(c?.id===COLLECTION&&c.name==='Sydney Dive Courses'&&c.visibility==='private'&&c.siteId===SYDNEY_SITE,'Course collection identity mismatch');const site=(await request('GET',`/sites/${c.siteId}`)).site;check(site?.id===SYDNEY_SITE,'Course Docs site mismatch');return c}
 export const FAMILIES=[
  {slug:'advanced-and-refresher',name:'Advanced Open Water and Refresher',keys:['padi-advanced-open-water-sydney','padi-reactivate-sydney']},
  {slug:'specialty',name:'Specialty Courses',keys:['padi-nitrox-sydney','padi-peak-performance-buoyancy-sydney','padi-deep-diver-sydney','padi-dry-suit-diver-sydney','padi-underwater-navigator-sydney','padi-equipment-specialist-sydney','padi-sidemount-diver-sydney','padi-wreck-diver-sydney','padi-shark-conservation-sydney','padi-full-face-mask-sydney']},
@@ -71,12 +73,24 @@ export const FAMILIES=[
 ];
 export function schedulePlans(snapshot){
  const plans=FAMILIES.map(f=>{const sessions=snapshot.sessions.filter(r=>f.keys.includes(r.courseKey));return {slug:'upcoming-sydney-'+f.slug+'-course-dates',name:'Upcoming Sydney '+f.name+' Dates — Updated Daily',sessions}}).filter(f=>f.sessions.length);
- check(plans.reduce((n,p)=>n+p.sessions.length,0)===snapshot.sessions.length,'A course has no schedule family');
+ // Keep occasional junior listings in the refreshed overview. A standalone
+ // family article would become stale as soon as the last booking disappeared.
+ const junior=snapshot.sessions.filter(r=>r.courseKey===JUNIOR);
+ check(plans.reduce((n,p)=>n+p.sessions.length,0)+junior.length===snapshot.sessions.length,'A course has no schedule family');
  const familyPlans=plans.map(p=>({...p,text:renderCourseSnapshot({...snapshot,sessions:p.sessions}).replace('ABYSS_COURSE_SNAPSHOT_V1','ABYSS_COURSE_SNAPSHOT_V2').replace('<h2>'+TITLE+'</h2>','<h2>'+escape(p.name)+'</h2>').replace('future course listings; source total','future listings in this course family; source total')}));
- const next=[];for(const [name,rows] of Map.groupBy(snapshot.sessions,r=>r.course)){next.push(...rows.filter(r=>r.bookingStatus==='listed with places at check').slice(0,2));}
+ const next=[];for(const [name,rows] of Map.groupBy(snapshot.sessions,r=>r.course)){next.push(...rows.filter(r=>r.courseKey!==JUNIOR&&r.bookingStatus==='listed with places at check').slice(0,2));}
  next.sort((a,b)=>a.startDate.localeCompare(b.startDate)||a.course.localeCompare(b.course));
  let overview=renderCourseSnapshot({...snapshot,sessions:next}).replace('ABYSS_COURSE_SNAPSHOT_V1','ABYSS_COURSE_SNAPSHOT_V2');
  overview=overview.replace('<h2>How to recommend a date</h2>',`<h2>Complete date range by course family</h2><p>The full validated snapshot contains ${snapshot.sessions.length} future listings. This overview shows up to two next entries per course that have no source timetable conflict and were listed with places. For later dates, sold-out entries or timetable queries, retrieve the matching daily family article:</p><ul>${familyPlans.map(p=>'<li>'+escape(p.name)+'</li>').join('')}</ul><h2>How to recommend a date</h2>`);
+ if(junior.length){
+  overview+='<h2>Kids Scuba Diving Lessons (Junior Open Water)</h2><p>Use the children’s programme only. Check junior requirements with Abyss. These listings are separate from standard group Open Water.</p>';
+  for(const r of junior){
+   const eligible=r.bookingStatus==='listed with places at check'&&!r.warnings.length;
+   overview+=eligible
+    ?'<p><a href="'+escape(r.bookingUrl)+'">Check Junior Open Water from '+escape(r.startDate)+' to '+escape(r.endDate)+'</a> at AUD $'+r.price.toFixed(2)+'. Confirm the full timetable and current availability.</p>'
+    :'<p>Junior listing '+escape(r.startDate)+' to '+escape(r.endDate)+': '+escape(r.bookingStatus)+'. Do not offer this date. Ask Abyss for a confirmed alternative.</p>';
+  }
+ }
  const buoyancySessions=snapshot.sessions.filter(r=>r.courseKey==='padi-peak-performance-buoyancy-sydney');
  const focused=[];
  if(buoyancySessions.length){
