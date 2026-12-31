@@ -39,10 +39,11 @@ export function buildCourseSnapshot(raw,mapping,{now=DateTime.now(),previous=nul
  return {version:1,checkedAt:checked.toISO(),localDate:checked.toISODate(),staleAfter:checked.plus({hours:48}).toISO(),source:SOURCE_URL,extraction:raw.extraction,sessions};
 }
 // DS360 may remove a full event from the booking form or select another date.
- // Preserve the calendar entry as evidence, without a booking link in any article.
+// Preserve the calendar entry as evidence, without a booking link in any article.
 const soldOut=r=>r.available===0&&r.bookingStatus==='sold out at check';
+const hasBookingLink=r=>!soldOut(r)&&(r.courseKey!==JUNIOR||(r.bookingStatus==='listed with places at check'&&!r.warnings.length));
 export async function validateBookingLinks(snapshot,fetchImpl=fetch){
- const pending=snapshot.sessions.filter(r=>!soldOut(r)),failures=[];
+ const pending=snapshot.sessions.filter(hasBookingLink),failures=[];
  await Promise.all(Array.from({length:4},async()=>{while(pending.length){const s=pending.shift();try{const r=await fetchImpl(s.bookingUrl,{signal:AbortSignal.timeout(45000),redirect:'follow'});check(r.ok,`HTTP ${r.status}`);const u=new URL(r.url),body=await r.text();check(u.origin==='https://www.abyss.com.au'&&u.pathname.startsWith('/courses/'),'Unexpected redirect');check(!/access denied|forbidden access|verify you are human/i.test(body),'Blocked course link');check(body.includes(s.id),'Selected booking ID absent from course page');check(body.includes('Add to Cart')||body.includes('Book Now')||body.includes('Contact us')||body.includes('contact_us'),'Booking controls missing');s.linkCheckedAt=snapshot.checkedAt;}catch(e){failures.push(`${s.id}: ${e.message}`)}}}));check(!failures.length,`Broken or unverified booking links: ${failures.join('; ')}`);
 }
 // Goal terms help the Agent retrieve dates when a diver describes an outcome rather than a course name.
@@ -88,7 +89,7 @@ export function schedulePlans(snapshot){
  if(junior.length){
   overview+='<h2>Kids Scuba Diving Lessons (Junior Open Water)</h2><p>Use the children’s programme only. Check junior requirements with Abyss. These listings are separate from standard group Open Water.</p>';
   for(const r of junior){
-   const eligible=r.bookingStatus==='listed with places at check'&&!r.warnings.length;
+   const eligible=hasBookingLink(r);
    overview+=eligible
     ?'<p><a href="'+escape(r.bookingUrl)+'">Check Junior Open Water from '+escape(r.startDate)+' to '+escape(r.endDate)+'</a> at AUD $'+r.price.toFixed(2)+'. Confirm the full timetable and current availability.</p>'
     :'<p>Junior listing '+escape(r.startDate)+' to '+escape(r.endDate)+': '+escape(r.bookingStatus)+'. Do not offer this date. Ask Abyss for a confirmed alternative.</p>';
@@ -172,6 +173,9 @@ export async function publishCourseSnapshot(snapshot,{request}={}){
  if(!id)id=await request('POST','/articles',{collectionId:COLLECTION,status:'published',slug:p.slug,name:p.name,text:p.text,categories:['6ab8b3eb7b6962906797d354'],keywords});else await request('PUT',`/articles/${id}`,{text:p.text,keywords});
  const read=(await request('GET',`/articles/${id}`)).article;check(read.status==='published'&&read.collectionId===COLLECTION&&comparable(read.text)===comparable(p.text),'Published course snapshot readback mismatch');results.push({id,name:p.name,status:'published-and-verified'});
  }
- return {status:results.every(r=>r.status==='already-published-today')?'already-published-today':'published-and-verified',id:results.at(-1).id,count:snapshot.sessions.length,articles:results};
+ // Daily health compares publication.count with unique event links read back
+ // from Docs. Keep the complete number of listings separately for audit.
+ const linkCount=snapshot.sessions.filter(hasBookingLink).length;
+ return {status:results.every(r=>r.status==='already-published-today')?'already-published-today':'published-and-verified',id:results.at(-1).id,count:linkCount,listingCount:snapshot.sessions.length,articles:results};
 }
 export {makeDocsClient};
