@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-01T09:50:36.382+11:00",
+  "checkedAt": "2027-01-01T10:28:32.041+11:00",
   "localDate": "2027-01-01",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -9,22 +9,22 @@
       "key": "calendar",
       "label": "Sydney Dive Calendar",
       "state": "PASS",
-      "checkedAt": "2027-01-01T01:22:54.009+11:00",
+      "checkedAt": "2027-01-01T10:27:33.684+11:00",
       "count": 78,
       "publishedUniqueEventLinks": 78,
       "due": "08:00",
       "workflow": "sync-helpscout-calendar.yml",
       "latestRun": {
-        "id": 52980837285,
+        "id": 53055288789,
         "event": "schedule",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/52980837285"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/53055288789"
       },
       "lastSuccessfulScheduledRun": {
-        "id": 52980837285,
-        "createdAt": "2026-12-31T14:21:42Z",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/52980837285"
+        "id": 53055288789,
+        "createdAt": "2026-12-31T23:26:30Z",
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/53055288789"
       },
       "articles": [
         {
