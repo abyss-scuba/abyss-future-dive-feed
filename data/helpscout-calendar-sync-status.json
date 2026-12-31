@@ -1,6 +1,6 @@
 {
-  "checkedOn": "2026-12-31",
-  "checkedAt": "2026-12-31T10:31:10.935+11:00",
+  "checkedOn": "2027-01-01",
+  "checkedAt": "2027-01-01T01:22:54.009+11:00",
   "calendar": {
     "matched": 48,
     "conflicts": 0,
@@ -8,7 +8,7 @@
     "diveCounts": 17,
     "source": "calendar.json + widgets"
   },
-  "eventCount": 79,
+  "eventCount": 78,
   "firstDate": "2027-01-02",
   "lastDate": "2027-02-21",
   "result": "verified"
