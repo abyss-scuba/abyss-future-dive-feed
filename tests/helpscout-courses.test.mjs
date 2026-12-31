@@ -130,3 +130,16 @@ test('a full course can lose its DS360 booking option without advertising a wron
  assert.ok(renderCourseSnapshot(sample).includes(open.bookingUrl));
  await assert.rejects(validateBookingLinks(sample,async url=>({ok:true,url,text:async()=>'<p>Wrong date Book Now</p>'})),/Selected booking ID absent/);
 });
+
+test('publication receipt counts the exact links expected by daily health separately from all listings',async()=>{
+ const s=make(),m=courseMock();
+ const receipt=await publishCourseSnapshot(s,{request:m.request});
+ const links=new Set();
+ for(const {id} of receipt.articles){
+  const {article}=await m.request('GET','/articles/'+id);
+  for(const [,href] of article.text.matchAll(/href="([^"]+\?q=[^"]+)"/g))links.add(href);
+ }
+ assert.equal(receipt.listingCount,s.sessions.length);
+ assert.equal(receipt.count,s.sessions.filter(r=>r.available>0).length);
+ assert.equal(receipt.count,links.size);
+});
