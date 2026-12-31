@@ -1,5 +1,5 @@
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs/promises';import {DateTime} from 'luxon';
-import {parseCalendar,buildCourseSnapshot,renderCourseSnapshot,publishCourseSnapshot,COLLECTION,TITLE,SLUG,comparable,schedulePlans,withFreediverDates,FREEDIVER_ARTICLE} from '../src/helpscout-courses.mjs';
+import {parseCalendar,buildCourseSnapshot,validateBookingLinks,renderCourseSnapshot,publishCourseSnapshot,COLLECTION,TITLE,SLUG,comparable,schedulePlans,withFreediverDates,FREEDIVER_ARTICLE} from '../src/helpscout-courses.mjs';
 import {publishKnowledge} from '../src/helpscout-course-knowledge.mjs';
 import {hash} from '../src/helpscout-courses.mjs';
 const raw=JSON.parse(await fs.readFile(new URL('./fixtures/course/rows.json',import.meta.url))),mapping=JSON.parse(await fs.readFile(new URL('../data/helpscout-course-mapping.json',import.meta.url))),now=DateTime.fromISO('2026-09-30T23:00:00+10:00'),make=(r=raw,p=null)=>buildCourseSnapshot(structuredClone(r),mapping,{now,previous:p});
@@ -116,4 +116,17 @@ test('the Sydney dates publisher rejects another site or a public collection bef
    return {collection:{id:COLLECTION,name:'Sydney Dive Courses',siteId:'5d0ed4d02c7d3a6ebd2268ed',visibility:'private',...patch}}};
   await assert.rejects(publishCourseSnapshot(make(),{request}),/collection identity/);
  }
+});
+
+test('a full course can lose its DS360 booking option without advertising a wrong link or blocking other dates',async()=>{
+ const s=make(),full=s.sessions.find(r=>r.available===0),open=s.sessions.find(r=>r.available>0);
+ const sample={...s,sessions:[full,open]};
+ const calls=[];
+ const page=async url=>{calls.push(url);return {ok:true,url,text:async()=>'<p>'+open.id+' Book Now</p>'}};
+ await validateBookingLinks(sample,page);
+ assert.deepEqual(calls,[open.bookingUrl]);assert.equal(open.linkCheckedAt,s.checkedAt);assert.equal(full.linkCheckedAt,undefined);
+ assert.ok(!renderCourseSnapshot(sample).includes(full.bookingUrl));
+ assert.ok(schedulePlans(sample).every(p=>!p.text.includes(full.bookingUrl)));
+ assert.ok(renderCourseSnapshot(sample).includes(open.bookingUrl));
+ await assert.rejects(validateBookingLinks(sample,async url=>({ok:true,url,text:async()=>'<p>Wrong date Book Now</p>'})),/Selected booking ID absent/);
 });
