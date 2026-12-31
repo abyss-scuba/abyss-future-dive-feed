@@ -1,16 +1,18 @@
 {
-  "attemptedAt": "2026-12-30T12:25:31.213+11:00",
-  "status": "failed-last-good-preserved",
-  "lastSuccessfulCheck": "2026-12-10T19:42:28.135+11:00",
-  "validUntil": "2026-12-11T07:30:00.000+11:00",
-  "localDate": "2026-12-10",
-  "futureCount": 0,
-  "prices": {},
+  "attemptedAt": "2026-12-31T11:15:58.829+11:00",
+  "status": "published-and-read-back",
+  "lastSuccessfulCheck": "2026-12-31T11:15:58.829+11:00",
+  "validUntil": "2027-01-01T07:30:00.000+11:00",
+  "localDate": "2026-12-31",
+  "futureCount": 1,
+  "prices": {
+    "100556466": 699
+  },
   "coverage": {
-    "sourceTotal": 0,
-    "pages": 0,
+    "sourceTotal": 1,
+    "pages": 1,
     "pageSizes": [
-      0
+      1
     ],
     "widget": "4869",
     "groups": "40518,40519"
@@ -18,12 +20,7 @@
   "publication": {
     "articleId": "6abda0e0535b0034271debb5",
     "status": "published-and-read-back",
-    "textHash": "9ef7dc1b7bca84913c8cfbceb7e7e6bb9b488fc3433283189753ae9bf1dce608"
+    "textHash": "1b1e981d423c4b2eda253a29b6f728eda1c96eb948acb50eb713f4d9f412340a"
   },
-  "agentVerification": "not verified",
-  "watchdogCheckedAt": "2026-12-10T19:56:02.031+11:00",
-  "watchdog": "current article verified",
-  "error": "Avelo collection identity/privacy mismatch",
-  "stale": true,
-  "fallbackError": "Avelo collection identity/privacy mismatch"
+  "agentVerification": "pending internal Test"
 }
