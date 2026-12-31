@@ -4,7 +4,7 @@ import {createHash} from 'node:crypto';
 import {makeDocsClient} from './helpscout-boat-bootstrap.mjs';
 export {makeDocsClient};
 export const SOURCE='https://www.abyss.com.au/avelo-course-beacon',COURSE='https://www.abyss.com.au/courses/avelo-dive-course',ZONE='Australia/Sydney',TITLE='Upcoming Avelo Course Dates — Updated Daily';
-export const SITE='6abd977b7cdaed3f1efa58af',COLLECTION='6abd97aa535b0034271deb9a';
+export const SITE='5d0ed4d02c7d3a6ebd2268ed',COLLECTION='6abd97aa535b0034271deb9a';
 export const check=(v,m)=>{if(!v)throw Error(m)};
 export const clean=s=>String(s??'').replace(/\s+/g,' ').trim();
 export const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -49,8 +49,14 @@ export function buildSnapshot(raw,{now=DateTime.now(),previous=null}={}){
 }
 export async function validateLinks(snapshot,fetchImpl=fetch){
  for(const r of snapshot.rows){const response=await fetchImpl(r.bookingUrl,{redirect:'follow',signal:AbortSignal.timeout(45000)});check(response.ok,`Avelo booking HTTP ${response.status}`);const u=new URL(response.url),original=new URL(r.bookingUrl);check(u.origin===original.origin&&u.pathname===original.pathname&&u.searchParams.get('q')===original.searchParams.get('q'),'Avelo booking redirect lost selected event');const html=await response.text(),$=load(html);check(!/verify you are human|access denied|checking your browser/i.test(html),'Avelo booking blocked');
- check(html.includes(r.id)&&html.includes(r.partNumber),'Selected Avelo booking identity not present');$('script,style,noscript').remove();const text=clean($('body').text());const date=DateTime.fromISO(r.startDate,{zone:ZONE}).toFormat('LLL d, yyyy');check(text.includes(date),'Selected Avelo date not present on booking page');check(text.includes('Add to Cart')||text.includes('Contact us for booking'),'Avelo booking controls missing');
- const starts=text.match(/Starts\s*:\s*(.*?)(?=Add to Cart|Description|Additional Information)/i)?.[1];check(starts&&starts.includes(date)&&starts.includes(r.course),'Selected Avelo event heading mismatch');
+ check(html.includes(r.id)&&html.includes(r.partNumber),'Selected Avelo booking identity not present');$('script,style,noscript').remove();$('p,div,br,a,button,label,h1,h2,h3').after(' ');const text=clean($('body').text());const date=DateTime.fromISO(r.startDate,{zone:ZONE,locale:'en'});
+ // DS360 can pad single-digit days and uses Book Now on the new booking form.
+ // Only accept the selected event heading, never dates elsewhere in the page.
+ check(/\b(?:Add to Cart|Book Now|Contact us for booking)\b/i.test(text),'Avelo booking controls missing');
+ const starts=text.match(/Starts\s*:\s*(.*?)(?=Add to Cart|Book Now|Contact us for booking|Description|Additional Information)/i)?.[1];
+ const headingDate=starts?.match(/^(?:[A-Za-z]+,\s*)?([A-Za-z]{3} \d{1,2}, \d{4})\s*:/)?.[1];
+ check(headingDate&&[date.toFormat('LLL d, yyyy'),date.toFormat('LLL dd, yyyy')].includes(headingDate),'Selected Avelo date not present on booking page');
+ check(starts.includes(r.course),'Selected Avelo event heading mismatch');
  const price=starts.match(/Price:\s*\$([\d,]+\.\d{2})/i);check(price&&Number(price[1].replace(/,/g,''))===r.price,'Avelo booking price differs from feed');
  r.selectedSessionDetails=clean(starts).replace(/\b\d+ Left!\s*/g,'').slice(0,1400);r.linkCheckedAt=snapshot.checkedAt;
  }
@@ -115,4 +121,4 @@ export async function publishKnowledge({request,articles,previous=null,saveBacku
  }
  return result;
 }
-export async function publishSnapshot({request,id,text}){await validateTarget(request);const current=(await request('GET',`/articles/${id}`)).article;check(current?.collectionId===COLLECTION&&current.name===TITLE&&current.status==='published'&&!current.hasDraft&&current.text.includes('ABYSS_AVELO_SNAPSHOT_V1'),'Avelo schedule identity/status mismatch');if(comparable(current.text)!==comparable(text))await request('PUT',`/articles/${id}`,{text});const verified=(await request('GET',`/articles/${id}`)).article;check(verified.name===TITLE&&verified.collectionId===COLLECTION&&comparable(verified.text)===comparable(text),'Avelo schedule readback mismatch');return {articleId:id,status:'published-and-read-back',textHash:hash(comparable(text))};}
+export async function publishSnapshot({request,id,text}){await validateTarget(request);const current=(await request('GET',`/articles/${id}`)).article;check(current?.id===id&&current.collectionId===COLLECTION&&current.name===TITLE&&current.status==='published'&&!current.hasDraft&&current.text.includes('ABYSS_AVELO_SNAPSHOT_V1'),'Avelo schedule identity/status mismatch');if(comparable(current.text)!==comparable(text))await request('PUT',`/articles/${id}`,{text});const verified=(await request('GET',`/articles/${id}`)).article;check(verified.id===id&&verified.status==='published'&&!verified.hasDraft&&verified.name===TITLE&&verified.collectionId===COLLECTION&&comparable(verified.text)===comparable(text),'Avelo schedule readback mismatch');return {articleId:id,status:'published-and-read-back',textHash:hash(comparable(text))};}
