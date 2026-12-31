@@ -1,5 +1,5 @@
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {DateTime} from 'luxon';
-import {expiry,buildSnapshot,parseCalendar,scrapeAvelo,staleHtml,renderSnapshot,validateLinks,resolvePack,publishKnowledge,hash,comparable,SITE,COLLECTION} from '../src/helpscout-avelo.mjs';
+import {expiry,buildSnapshot,parseCalendar,scrapeAvelo,staleHtml,renderSnapshot,validateLinks,resolvePack,publishKnowledge,hash,comparable,SITE,COLLECTION,publishSnapshot,TITLE} from '../src/helpscout-avelo.mjs';
 
 function docsFixture(article,{beforeReadback,beforeSecondRead}={}){
  let stored=structuredClone(article),reads=0;const writes=[],backups=[];
@@ -71,3 +71,30 @@ test('links must retain event and selected price, not only HTTP 200',async()=>{c
 test('stale customer body contains no old rows, prices or inventory claims',()=>{const html=staleHtml();assert.match(html,/STALE OR UNVERIFIED/);assert.ok(!html.includes('699')&&!html.includes('30 October'));assert.match(html,/live Avelo course page/);});
 test('knowledge uses fourteen articles and the same canonical course text',()=>{const p=JSON.parse(fs.readFileSync('data/helpscout-avelo-knowledge.json')),shared=JSON.parse(fs.readFileSync('data/helpscout-course-knowledge.json')),a=resolvePack(p,shared);assert.equal(a.length,14);assert.equal(a.filter(x=>x.sharedCourseArticleId).length,2);assert.equal(a.find(x=>x.sharedCourseArticleId==='6ab8bb8b7b6962906797d35a').text,shared.articles.find(x=>x.id==='6ab8bb8b7b6962906797d35a').text);});
 test('draft conflict prevents all knowledge writes',async()=>{let writes=0;const a={name:'Test',slug:'test',text:'<h2>Test</h2>',keywords:['one','two','three','four','five']};const request=async(m,p)=>{if(m!=='GET'){writes++;return;}if(p.startsWith('/collections/'+COLLECTION+'/articles'))return {articles:{page:1,pages:1,items:[{id:'abc'}]}};if(p==='/collections/'+COLLECTION)return {collection:{id:COLLECTION,siteId:SITE,name:'Avelo Diving',visibility:'private'}};if(p==='/sites/'+SITE)return {site:{id:SITE}};return {article:{id:'abc',collectionId:COLLECTION,status:'published',name:'Test',slug:'test',hasDraft:true,text:a.text}}};await assert.rejects(publishKnowledge({request,articles:[a],saveBackup:async()=>{}}),/conflict/);assert.equal(writes,0);});
+
+test('single digit dates and Book Now still require the exact selected date, product, controls and price',async()=>{
+ const item={...row,startDate:'08 Jan 2027',endDate:'08 Jan 2027',sessionDetails:['Start date: 08 Jan 2027 09:15 AM']};
+ const s=buildSnapshot(raw([item]),{now});
+ const validate=(day,control='Book Now',name=item.name,price='699.00')=>validateLinks(s,async()=>({ok:true,url:item.bookingUrl,
+  text:async()=>'<p>66991806 AVELO 30-10 Starts : Fri, Jan '+day+', 2027 : '+name+' (Price: $'+price+') (Ramsgate)</p><a>'+control+'</a><p>Other dates Jan 08, 2027</p>'}));
+ await validate('08');await validate('8','Add to Cart');
+ await assert.rejects(validate('09'),/date not present/);
+ await assert.rejects(validate('08','Details'),/controls missing/);
+ await assert.rejects(validate('08','Book Now','Other course'),/heading mismatch/);
+ await assert.rejects(validate('08','Book Now',item.name,'999.00'),/price differs/);
+});
+test('Avelo publishes only into the verified private Sydney collection and checks the saved schedule',async()=>{
+ const article={...keywordArticle(),name:TITLE,text:staleHtml()};
+ const text=renderSnapshot(buildSnapshot(raw(),{now}));
+ const f=docsFixture(article);
+ assert.equal(SITE,'5d0ed4d02c7d3a6ebd2268ed');
+ const saved=await publishSnapshot({request:f.request,id:article.id,text});
+ assert.equal(saved.status,'published-and-read-back');assert.deepEqual(f.writes,[{text}]);
+ for(const patch of [{siteId:'old-site'},{visibility:'public'},{id:'different'}]){
+  const request=async m=>{assert.equal(m,'GET');return {collection:{id:COLLECTION,siteId:SITE,name:'Avelo Diving',visibility:'private',...patch}}};
+  await assert.rejects(publishSnapshot({request,id:article.id,text}),/identity\/privacy/);
+ }
+ const conflict=docsFixture({...article,hasDraft:true});
+ await assert.rejects(publishSnapshot({request:conflict.request,id:article.id,text}),/identity\/status/);
+ assert.deepEqual(conflict.writes,[]);
+});
