@@ -9,7 +9,7 @@ test('reject duplicate, impossible date, changed course, price and capacity befo
 test('source timetable discrepancies remain flagged rather than silently corrected',()=>{const s=make(),bad=s.sessions.filter(x=>x.bookingStatus==='date confirmation required');assert.ok(bad.length>0);assert.ok(bad.every(x=>x.warnings.length));assert.ok(s.sessions.some(x=>x.firstSessionDate<x.startDate));});
 test('stale policy is 48 elapsed hours across Sydney DST',()=>{const r=buildCourseSnapshot(structuredClone(raw),mapping,{now:DateTime.fromISO('2026-10-03T02:30:00',{zone:'Australia/Sydney'})});assert.equal(DateTime.fromISO(r.staleAfter).diff(DateTime.fromISO(r.checkedAt),'hours').hours,48);assert.ok(r.staleAfter.endsWith('+11:00'));assert.ok(renderCourseSnapshot(r).includes('not real-time availability'));assert.ok(!renderCourseSnapshot(r).includes('Places left:'));});
 test('suspicious disappearance preserves last snapshot by rejecting candidate',()=>{const p=make(),r=structuredClone(raw);r.rows=r.rows.slice(0,50);assert.throws(()=>make(r,p),/fell by more/)});
-function docsMock(current=null){let articles=Array.isArray(current)?structuredClone(current):current?[current]:[],mutations=[];return {mutations,request:async(method,path,body)=>{if(method==='GET'&&path.startsWith('/collections/')&&path.includes('/articles'))return {articles:{items:articles,page:1,pages:1}};if(method==='GET'&&path.startsWith('/collections/'))return {collection:{id:COLLECTION,name:'Sydney Dive Courses',siteId:'6ab8b2dd4b37f75b5ff65b9c',visibility:'private'}};if(method==='GET'&&path==='/sites/6ab8b2dd4b37f75b5ff65b9c')return {site:{id:'6ab8b2dd4b37f75b5ff65b9c',title:'Dive course Doc'}};if(method==='GET'&&path.startsWith('/articles/'))return {article:articles.find(a=>a.id===path.split('/').at(-1))};mutations.push({method,path,body});if(method==='POST'){const article={...body,id:String(articles.length+1).padStart(24,'0'),hasDraft:false};articles.push(article);return article.id}if(method==='PUT'){const i=articles.findIndex(a=>a.id===path.split('/').at(-1));articles[i]={...articles[i],...body};return null}throw Error('Unexpected request')},get:()=>articles.find(a=>a.name===TITLE)}}
+function docsMock(current=null){let articles=Array.isArray(current)?structuredClone(current):current?[current]:[],mutations=[];return {mutations,request:async(method,path,body)=>{if(method==='GET'&&path.startsWith('/collections/')&&path.includes('/articles'))return {articles:{items:articles,page:1,pages:1}};if(method==='GET'&&path.startsWith('/collections/'))return {collection:{id:COLLECTION,name:'Sydney Dive Courses',siteId:'5d0ed4d02c7d3a6ebd2268ed',visibility:'private'}};if(method==='GET'&&path==='/sites/5d0ed4d02c7d3a6ebd2268ed')return {site:{id:'5d0ed4d02c7d3a6ebd2268ed',title:'Abyss Scuba Diving - Sydney Knowledge Base'}};if(method==='GET'&&path.startsWith('/articles/'))return {article:articles.find(a=>a.id===path.split('/').at(-1))};mutations.push({method,path,body});if(method==='POST'){const article={...body,id:String(articles.length+1).padStart(24,'0'),hasDraft:false};articles.push(article);return article.id}if(method==='PUT'){const i=articles.findIndex(a=>a.id===path.split('/').at(-1));articles[i]={...articles[i],...body};return null}throw Error('Unexpected request')},get:()=>articles.find(a=>a.name===TITLE)}}
 const freediverFixture=(extra={})=>({...FREEDIVER_ARTICLE,collectionId:COLLECTION,status:'published',hasDraft:false,text:'<h2>Owner-approved course facts</h2><p>Keep these facts and links.</p>',keywords:['curated freediving keyword'],...extra});
 const courseMock=(current=[])=>docsMock([freediverFixture(),...(Array.isArray(current)?current:[current])]);
 test('creates once, reads back, and skips duplicate Sydney local-day publication',async()=>{const s=make(),m=courseMock();const p=await publishCourseSnapshot(s,{request:m.request});assert.equal(p.status,'published-and-verified');assert.equal(comparable(m.get().text),comparable(schedulePlans(s).at(-1).text));await publishCourseSnapshot(s,{request:m.request});assert.equal(m.mutations.length,8);});
@@ -89,3 +89,31 @@ test('unrelated live edits and drafts survive while only the changed Avelo recor
 test('a live conflict on the changed source still blocks every mutation',async()=>{const {pack,existing,previous}=await managedFixture();pack.articles[0].text+='<p>Managed change</p>';existing[0].text+='<p>Concurrent live change</p>';const m=docsMock(existing);await assert.rejects(publishKnowledge({pack,previous,request:m.request,saveBackup:async()=>{}}),/edited since/);assert.equal(m.mutations.length,0);});
 test('preserved live edits are not adopted as permission to overwrite later',async()=>{const {pack,existing,previous}=await managedFixture();existing[2].text+='<p>Colleague change</p>';const m=docsMock(existing);const articles=await publishKnowledge({pack,previous,request:m.request,saveBackup:async()=>{}});assert.equal(m.mutations.length,0);pack.articles[2].text+='<p>Later managed change</p>';await assert.rejects(publishKnowledge({pack,previous:{articles},request:m.request,saveBackup:async()=>{}}),/edited since/);assert.equal(m.mutations.length,0);});
 test('after baseline migration, managed keyword changes are not skipped',async()=>{const {pack,existing,previous}=await managedFixture();const m=docsMock(existing);const articles=await publishKnowledge({pack,previous,request:m.request,saveBackup:async()=>{}});pack.articles[0].keywords.push('new approved search phrase');await publishKnowledge({pack,previous:{articles},request:m.request,saveBackup:async()=>{}});assert.equal(m.mutations.length,1);assert.ok(m.mutations[0].body.keywords.includes('new approved search phrase'));});
+
+test('junior sessions stay in the overview, with No Date or full rows excluded from offers',()=>{
+ const junior={name:'Kids Scuba Diving Lessons',description:'Junior Open Water Diver No Date',
+  startDate:'13 Jan 2027',endDate:'14 Jan 2027',maxPlaces:'2',available:'0',price:'$995.00',
+  sessionDetails:['Start date: 13 Jan 2027 07:45 AM'],
+  bookingUrl:'https://www.abyss.com.au/courses/kids-scuba-diving-lessons?q='+Buffer.from('part_number=Junior&open_cart_id=900000000').toString('base64')};
+ const withJunior=()=>make({...raw,rows:[...raw.rows,junior]});
+ const s=withJunior(),entry=s.sessions.find(x=>x.id==='900000000');
+ assert.equal(entry.articleSlug,'padi-open-water-sydney');
+ assert.equal(entry.bookingStatus,'sold out at check');
+ const plans=schedulePlans(s);
+ assert.equal(plans.length,schedulePlans(make()).length);
+ assert.match(plans.at(-1).text,/Junior listing 2027-01-13 to 2027-01-14: sold out at check/);
+ assert.ok(!plans.some(p=>p.text.includes(junior.bookingUrl)));
+ junior.available='2';
+ assert.ok(!schedulePlans(withJunior()).some(p=>p.text.includes(junior.bookingUrl)));
+ junior.description='Junior Open Water Diver';
+ assert.ok(schedulePlans(withJunior()).at(-1).text.includes(junior.bookingUrl));
+ junior.name='Other Kids Course';
+ assert.throws(withJunior,/Unmapped course name/);
+});
+test('the Sydney dates publisher rejects another site or a public collection before writing',async()=>{
+ for(const patch of [{siteId:'old-site'},{visibility:'public'}]){
+  const request=async(m,p)=>{assert.equal(m,'GET');assert.equal(p,'/collections/'+COLLECTION);
+   return {collection:{id:COLLECTION,name:'Sydney Dive Courses',siteId:'5d0ed4d02c7d3a6ebd2268ed',visibility:'private',...patch}}};
+  await assert.rejects(publishCourseSnapshot(make(),{request}),/collection identity/);
+ }
+});
