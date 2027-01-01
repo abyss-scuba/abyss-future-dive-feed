@@ -22,5 +22,7 @@
     "status": "published-and-read-back",
     "textHash": "654bbca364bec1bb3f5c65836af9aa878feddeb57b148f3d918f15c31ea24b86"
   },
-  "agentVerification": "pending internal Test"
+  "agentVerification": "pending internal Test",
+  "watchdogCheckedAt": "2027-01-01T12:30:00.884+11:00",
+  "watchdog": "current article verified"
 }
