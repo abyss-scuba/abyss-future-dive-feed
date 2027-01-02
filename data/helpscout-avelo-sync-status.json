@@ -1,9 +1,9 @@
 {
-  "attemptedAt": "2027-01-01T12:09:07.566+11:00",
+  "attemptedAt": "2027-01-02T12:02:09.108+11:00",
   "status": "published-and-read-back",
-  "lastSuccessfulCheck": "2027-01-01T12:09:07.566+11:00",
-  "validUntil": "2027-01-02T07:30:00.000+11:00",
-  "localDate": "2027-01-01",
+  "lastSuccessfulCheck": "2027-01-02T12:02:09.108+11:00",
+  "validUntil": "2027-01-03T07:30:00.000+11:00",
+  "localDate": "2027-01-02",
   "futureCount": 1,
   "prices": {
     "100556466": 699
@@ -20,9 +20,7 @@
   "publication": {
     "articleId": "6abda0e0535b0034271debb5",
     "status": "published-and-read-back",
-    "textHash": "654bbca364bec1bb3f5c65836af9aa878feddeb57b148f3d918f15c31ea24b86"
+    "textHash": "75e45fa4b1636e955115c055543b560fd08245cc8396dcefeac362c44fcc3a5f"
   },
-  "agentVerification": "pending internal Test",
-  "watchdogCheckedAt": "2027-01-01T12:30:00.884+11:00",
-  "watchdog": "current article verified"
+  "agentVerification": "pending internal Test"
 }
