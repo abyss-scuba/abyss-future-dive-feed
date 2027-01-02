@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-02T10:31:28.182+11:00",
+  "checkedAt": "2027-01-02T12:02:45.136+11:00",
   "localDate": "2027-01-02",
   "repository": "abyss-scuba/abyss-future-dive-feed",
   "scope": "Seven maintained Help Scout date publishers, including derived date sections.",
@@ -216,7 +216,7 @@
     {
       "key": "travel",
       "label": "Dive Travel",
-      "state": "WARN",
+      "state": "FAIL",
       "checkedAt": "2027-01-01T13:04:55.524+11:00",
       "count": 13,
       "publishedUniqueEventLinks": 13,
@@ -245,16 +245,17 @@
           ],
           "eventLinks": 13,
           "bodyHash": "ffeff08bee2b202fa41d1286ede50aa4b681985447da5f39f3b4b927f4b9e366",
-          "errors": [],
-          "warnings": [
-            "awaiting-todays-refresh"
-          ]
+          "errors": [
+            "published-check-date-not-current"
+          ],
+          "warnings": []
         }
       ],
-      "errors": [],
-      "warnings": [
-        "Upcoming Abyss dive trips — dates and availability snapshot: awaiting-todays-refresh"
-      ]
+      "errors": [
+        "daily-publication-receipt-missing",
+        "Upcoming Abyss dive trips — dates and availability snapshot: published-check-date-not-current"
+      ],
+      "warnings": []
     },
     {
       "key": "shore",
@@ -389,23 +390,23 @@
     {
       "key": "avelo",
       "label": "Avelo Diving",
-      "state": "FAIL",
-      "checkedAt": "2027-01-01T12:09:07.566+11:00",
+      "state": "PASS",
+      "checkedAt": "2027-01-02T12:02:09.108+11:00",
       "count": 1,
       "publishedUniqueEventLinks": 1,
       "due": "10:30",
       "workflow": "sync-helpscout-avelo.yml",
       "latestRun": {
-        "id": 53069368394,
+        "id": 53226669840,
         "event": "schedule",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/53069368394"
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/53226669840"
       },
       "lastSuccessfulScheduledRun": {
-        "id": 53069368394,
-        "createdAt": "2027-01-01T01:29:22Z",
-        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/53069368394"
+        "id": 53226669840,
+        "createdAt": "2027-01-02T01:01:51Z",
+        "url": "https://github.com/abyss-scuba/abyss-future-dive-feed/actions/runs/53226669840"
       },
       "articles": [
         {
@@ -414,22 +415,15 @@
           "name": "Upcoming Avelo Course Dates — Updated Daily",
           "collectionId": "6abd97aa535b0034271deb9a",
           "checkDates": [
-            "2027-01-01"
+            "2027-01-02"
           ],
           "eventLinks": 1,
-          "bodyHash": "69c2d64d6d1dcc403fb2c76f3c4d1f5883d59c40c393700349a85cf00c21e44b",
-          "errors": [
-            "published-check-date-not-current",
-            "published-date-section-expired"
-          ],
+          "bodyHash": "44fa32af16036d262365ea72cec66e4ab054390b72ad7aa1d937b3313adcbe49",
+          "errors": [],
           "warnings": []
         }
       ],
-      "errors": [
-        "daily-publication-receipt-missing",
-        "Upcoming Avelo Course Dates — Updated Daily: published-check-date-not-current",
-        "Upcoming Avelo Course Dates — Updated Daily: published-date-section-expired"
-      ],
+      "errors": [],
       "warnings": []
     }
   ],
